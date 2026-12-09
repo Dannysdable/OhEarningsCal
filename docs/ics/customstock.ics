@@ -6,9 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:Earnings Calendar 财报日历
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:zBPdLzlvNTFvYORfpYJkx
+UID:faTvfnA9KDEL7v78G1P8T
 SUMMARY:百度 发布财报
-DTSTAMP:20261209T020445Z
+DTSTAMP:20261209T182043Z
 DTSTART;VALUE=DATE:20261116
 DESCRIPTION:财务季度：Sep/2026。\n代码：BIDU，公司：百度，行业: 互联网。\n预计每股收益: $0.57，当前市值: $25
 	\,158\,281\,200。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=BIDU \n在富途查
@@ -22,9 +22,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:d3zllhngZtrc2XXbF1WqJ
+UID:O4GNXZurfGIdd8jzwbAoP
 SUMMARY:小鹏汽车 发布财报
-DTSTAMP:20261209T020445Z
+DTSTAMP:20261209T182043Z
 DTSTART;VALUE=DATE:20261116
 DESCRIPTION:财务季度：Sep/2026。\n代码：XPEV，公司：小鹏汽车，行业: 汽车。\n预计每股收益: ，当前市值: $9\,264
 	\,538\,600。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=XPEV \n在富途查看：htt
@@ -38,9 +38,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:P5pC32ugqBaqT38yvJrSQ
+UID:ZGpA-hL9Vaq2jdPXjAIHo
 SUMMARY:京东 发布财报
-DTSTAMP:20261209T020445Z
+DTSTAMP:20261209T182043Z
 DTSTART;VALUE=DATE:20261117
 DESCRIPTION:财务季度：Sep/2026。\n代码：JD，公司：京东，行业: 电子商务。\n预计每股收益: $0.89，当前市值: $34\
 	,177\,921\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=JD \n在富途查看：h
@@ -54,9 +54,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:cRyv0JJ66t8-cp_kLgEzf
+UID:1lc0yXP0muYg_Bzo1jliM
 SUMMARY:阿里巴巴 发布财报
-DTSTAMP:20261209T020445Z
+DTSTAMP:20261209T182043Z
 DTSTART;VALUE=DATE:20261119
 DESCRIPTION:财务季度：Sep/2026。\n代码：BABA，公司：阿里巴巴，行业: 电子商务。\n预计每股收益: $1.56，当前市值: 
 	$201\,817\,309\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=BABA \n
@@ -70,9 +70,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sLP0-EI17PcTGEt6TAIo9
+UID:aEaeNzZElmOO_FSICAUuQ
 SUMMARY:拼多多 发布财报
-DTSTAMP:20261209T020445Z
+DTSTAMP:20261209T182043Z
 DTSTART;VALUE=DATE:20261119
 DESCRIPTION:财务季度：Sep/2026。\n代码：PDD，公司：拼多多，行业: 电子商务。\n预计每股收益: $2.61，当前市值: $1
 	22\,412\,098\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=PDD \n在富途
@@ -86,9 +86,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:X0YlxnaIznOXQLd7swVZj
+UID:WZyWp-o6M42YE7ZitWwWm
 SUMMARY:理想汽车 发布财报
-DTSTAMP:20261209T020445Z
+DTSTAMP:20261209T182043Z
 DTSTART;VALUE=DATE:20261125
 DESCRIPTION:财务季度：Sep/2026。\n代码：LI，公司：理想汽车，行业: 汽车。\n预计每股收益: ($0.08)，当前市值: $1
 	0\,456\,837\,100。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=LI \n在富途查看
@@ -102,9 +102,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ru2wjqGKg2is46c0Aal3h
+UID:3aHLrD_ZFW52xrlRaSnrU
 SUMMARY:BOSS 直聘 发布财报
-DTSTAMP:20261209T020445Z
+DTSTAMP:20261209T182043Z
 DTSTART;VALUE=DATE:20261125
 DESCRIPTION:财务季度：Sep/2026。\n代码：BZ，公司：BOSS 直聘，行业: 人力资源。\n预计每股收益: ($0.02)，当前市
 	值: $6\,010\,986\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=BZ \n在
@@ -118,9 +118,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:kNHFxKBWfK5Y-Or5fdCn8
+UID:fwtd2D9Xyp19AVljf_ulM
 SUMMARY:蔚来 发布财报
-DTSTAMP:20261209T020445Z
+DTSTAMP:20261209T182043Z
 DTSTART;VALUE=DATE:20261201
 DESCRIPTION:财务季度：Sep/2026。\n代码：NIO，公司：蔚来，行业: 汽车。\n预计每股收益: ($0.03)，当前市值: $7\
 	,241\,377\,800。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=NIO \n在富途查看：
@@ -134,9 +134,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:G-ukWq6ThBxHAT46dDCz5
+UID:zuL-dmazeRPbx6aWuhIPa
 SUMMARY:C3.ai 发布财报
-DTSTAMP:20261209T020445Z
+DTSTAMP:20261209T182043Z
 DTSTART;VALUE=DATE:20261202
 DESCRIPTION:财务季度：Oct/2026。\n代码：AI，公司：C3.ai，行业: 软件。\n预计每股收益: ($0.58)，当前市值: $
 	1\,763\,755\,010。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=AI \n在富途查看
