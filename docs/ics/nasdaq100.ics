@@ -1,419 +1,330 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 CALSCALE:GREGORIAN
-PRODID:nasdaq100 Earnings Calendar
+PRODID:oh-earnings-cal/nasdaq100
 METHOD:PUBLISH
-X-WR-CALNAME:Earnings Calendar 财报日历
+X-WR-CALNAME:Nasdaq-100 Earnings Calendar
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:oDWAKOGaEPI6ByJiZxz6S
-SUMMARY:英伟达 发布财报
-DTSTAMP:20261217T111746Z
-DTSTART;VALUE=DATE:20261117
-DESCRIPTION:财务季度：Oct/2026。\n代码：NVDA，公司：英伟达
-	，行业: 信息技术。\n预计每股收益: $2.47，当前市值: $3\,
-	746\,585\,900\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?s
-	ymbol=NVDA \n在富途查看：https://www.futunn.com/hk/stock/NVDA-US 
-STATUS:CONFIRMED
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:TQFppsDK8CVXhHVTR46KA
-SUMMARY:京东 发布财报
-DTSTAMP:20261217T111746Z
-DTSTART;VALUE=DATE:20261117
-DESCRIPTION:财务季度：Sep/2026。\n代码：JD，公司：京东，行
-	业: 非必需消费品。\n预计每股收益: $0.89，当前市值: $34\
-	,177\,921\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbo
-	l=JD \n在富途查看：https://www.futunn.com/hk/stock/JD-US 
-STATUS:CONFIRMED
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:hGD1L2JTCV6XQ8_EJ8NQa
-SUMMARY:派拓网络 发布财报
-DTSTAMP:20261217T111746Z
-DTSTART;VALUE=DATE:20261118
-DESCRIPTION:财务季度：Oct/2026。\n代码：PANW，公司：派拓网
-	络，行业: 资讯技术。\n预计每股收益: $0.52，当前市值: $
-	278\,205\,170\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?s
-	ymbol=PANW \n在富途查看：https://www.futunn.com/hk/stock/PANW-US 
-STATUS:CONFIRMED
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:kI-VmG4YXAZ9Tg6hZw4F0
-SUMMARY:拼多多 发布财报
-DTSTAMP:20261217T111746Z
+UID:FbcOxSRzDkDqOTPviEMHu
+SUMMARY:WMT Walmart earnings
+DTSTAMP:20261219T195527Z
 DTSTART;VALUE=DATE:20261119
-DESCRIPTION:财务季度：Sep/2026。\n代码：PDD，公司：拼多多
-	，行业: 非必需消费品。\n预计每股收益: $2.61，当前市值
-	: $122\,412\,098\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks:/
-	/?symbol=PDD \n在富途查看：https://www.futunn.com/hk/stock/PDD-US 
+DESCRIPTION:🏢 Walmart\n📊 Symbol: WMT\n🏭 Industry: Department/Specialty Reta
+	il Stores\n📅 Fiscal quarter: Oct/2026\n💵 EPS forecast: $0.64\n💰 Market cap
+	: $999\,969\,390\,000\n\n📱 Open in Stocks app: stocks://?symbol=WMT\n🌐 Yah
+	oo Finance: https://finance.yahoo.com/quote/WMT\n\n— — —\nEarnings calenda
+	r by Beavern · https://beavern.com\nMove your scattered records into one p
+	lace and see the whole picture at a glance.
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Reminder
+DESCRIPTION:Earnings reminder
 TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:b2FnywCO3dI99QSo09rpn
-SUMMARY:Intuit 发布财报
-DTSTAMP:20261217T111746Z
+UID:3i0JkatV7GD13vczn3nkj
+SUMMARY:PDD PDD Holdings earnings
+DTSTAMP:20261219T195527Z
 DTSTART;VALUE=DATE:20261119
-DESCRIPTION:财务季度：Oct/2026。\n代码：INTU，公司：Intuit，
-	行业: 信息技术。\n预计每股收益: $2.47，当前市值: $82\,84
-	8\,506\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=I
-	NTU \n在富途查看：https://www.futunn.com/hk/stock/INTU-US 
+DESCRIPTION:🏢 PDD Holdings\n📊 Symbol: PDD\n🏭 Industry: EDP Services\n📅 Fisc
+	al quarter: Sep/2026\n💵 EPS forecast: $2.61\n💰 Market cap: $122\,412\,098\
+	,000\n\n📱 Open in Stocks app: stocks://?symbol=PDD\n🌐 Yahoo Finance: https
+	://finance.yahoo.com/quote/PDD\n\n— — —\nEarnings calendar by Beavern · ht
+	tps://beavern.com\nMove your scattered records into one place and see the 
+	whole picture at a glance.
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Reminder
+DESCRIPTION:Earnings reminder
 TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:uaRg8Ir2oExvFwR-BVAN6
-SUMMARY:罗斯百货 发布财报
-DTSTAMP:20261217T111746Z
+UID:AEqKpKr_oq4B1gwCwjyJH
+SUMMARY:INTU Intuit earnings
+DTSTAMP:20261219T195527Z
 DTSTART;VALUE=DATE:20261119
-DESCRIPTION:财务季度：Oct/2026。\n代码：ROST，公司：罗斯百
-	货，行业: 非必需消费品。\n预计每股收益: $1.85，当前市
-	值: $70\,241\,354\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks
-	://?symbol=ROST \n在富途查看：https://www.futunn.com/hk/stock/ROST-U
-	S 
+DESCRIPTION:🏢 Intuit\n📊 Symbol: INTU\n🏭 Industry: Computer Software\n📅 Fisc
+	al quarter: Oct/2026\n💵 EPS forecast: $2.47\n💰 Market cap: $82\,848\,506\,
+	000\n\n📱 Open in Stocks app: stocks://?symbol=INTU\n🌐 Yahoo Finance: https
+	://finance.yahoo.com/quote/INTU\n\n— — —\nEarnings calendar by Beavern · h
+	ttps://beavern.com\nMove your scattered records into one place and see the
+	 whole picture at a glance.
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Reminder
+DESCRIPTION:Earnings reminder
 TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:D4KDSctqxBlQ-TcYkgdGQ
-SUMMARY:CrowdStrike 发布财报
-DTSTAMP:20261217T111746Z
+UID:Bee6p4UbrtGaqa_kGkKxY
+SUMMARY:ROST Ross Stores earnings
+DTSTAMP:20261219T195527Z
+DTSTART;VALUE=DATE:20261119
+DESCRIPTION:🏢 Ross Stores\n📊 Symbol: ROST\n🏭 Industry: Clothing/Shoe/Access
+	ory Stores\n📅 Fiscal quarter: Oct/2026\n💵 EPS forecast: $1.85\n💰 Market ca
+	p: $70\,241\,354\,000\n\n📱 Open in Stocks app: stocks://?symbol=ROST\n🌐 Ya
+	hoo Finance: https://finance.yahoo.com/quote/ROST\n\n— — —\nEarnings calen
+	dar by Beavern · https://beavern.com\nMove your scattered records into one
+	 place and see the whole picture at a glance.
+STATUS:CONFIRMED
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Earnings reminder
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:41tHI49VB3TrkZi4SqouY
+SUMMARY:CRWD CrowdStrike earnings
+DTSTAMP:20261219T195527Z
 DTSTART;VALUE=DATE:20261123
-DESCRIPTION:财务季度：Oct/2026。\n代码：CRWD，公司：CrowdStrik
-	e，行业: 信息技术。\n预计每股收益: $0，当前市值: $213\,
-	971\,665\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol
-	=CRWD \n在富途查看：https://www.futunn.com/hk/stock/CRWD-US 
+DESCRIPTION:🏢 CrowdStrike\n📊 Symbol: CRWD\n🏭 Industry: Software\n📅 Fiscal q
+	uarter: Oct/2026\n💵 EPS forecast: $0\n💰 Market cap: $213\,971\,665\,000\n\
+	n📱 Open in Stocks app: stocks://?symbol=CRWD\n🌐 Yahoo Finance: https://fin
+	ance.yahoo.com/quote/CRWD\n\n— — —\nEarnings calendar by Beavern · https:/
+	/beavern.com\nMove your scattered records into one place and see the whole
+	 picture at a glance.
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Reminder
+DESCRIPTION:Earnings reminder
 TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:i63GmZed40bKCud1Nwd21
-SUMMARY:Zscaler 发布财报
-DTSTAMP:20261217T111746Z
-DTSTART;VALUE=DATE:20261123
-DESCRIPTION:财务季度：Oct/2026。\n代码：ZS，公司：Zscaler，
-	行业: 信息技术。\n预计每股收益: $0.12，当前市值: $37\,37
-	8\,658\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=Z
-	S \n在富途查看：https://www.futunn.com/hk/stock/ZS-US 
-STATUS:CONFIRMED
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:P504xm5QNnbpqTyg3nWMc
-SUMMARY:Zoom 发布财报
-DTSTAMP:20261217T111746Z
-DTSTART;VALUE=DATE:20261123
-DESCRIPTION:财务季度：Oct/2026。\n代码：ZM，公司：Zoom，行
-	业: 信息技术。\n预计每股收益: $1，当前市值: $25\,102\,151
-	\,700。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=ZM \n
-	在富途查看：https://www.futunn.com/hk/stock/ZM-US 
-STATUS:CONFIRMED
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:OOkSSzr6MFA9tn5uDt-r9
-SUMMARY:亚德诺半导体 发布财报
-DTSTAMP:20261217T111746Z
+UID:LfRHqGqnDelfIzKR7reAR
+SUMMARY:ADI Analog Devices earnings
+DTSTAMP:20261219T195527Z
 DTSTART;VALUE=DATE:20261124
-DESCRIPTION:财务季度：Oct/2026。\n代码：ADI，公司：亚德诺
-	半导体，行业: 信息技术。\n预计每股收益: $3.89，当前市
-	值: $183\,529\,177\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stock
-	s://?symbol=ADI \n在富途查看：https://www.futunn.com/hk/stock/ADI-US
-	 
+DESCRIPTION:🏢 Analog Devices\n📊 Symbol: ADI\n🏭 Industry: Semiconductors\n📅 
+	Fiscal quarter: Oct/2026\n💵 EPS forecast: $3.89\n💰 Market cap: $151\,644\,
+	766\,000\n\n📱 Open in Stocks app: stocks://?symbol=ADI\n🌐 Yahoo Finance: h
+	ttps://finance.yahoo.com/quote/ADI\n\n— — —\nEarnings calendar by Beavern 
+	· https://beavern.com\nMove your scattered records into one place and see 
+	the whole picture at a glance.
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Reminder
+DESCRIPTION:Earnings reminder
 TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:E-fTAIKd1B85pII2eFGPR
-SUMMARY:Autodesk 发布财报
-DTSTAMP:20261217T111746Z
+UID:NbOSMxMw-ftKiLWK3d1E2
+SUMMARY:ADSK Autodesk earnings
+DTSTAMP:20261219T195527Z
 DTSTART;VALUE=DATE:20261124
-DESCRIPTION:财务季度：Oct/2026。\n代码：ADSK，公司：Autodesk
-	，行业: 信息技术。\n预计每股收益: $2.27，当前市值: $53\
-	,363\,970\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbo
-	l=ADSK \n在富途查看：https://www.futunn.com/hk/stock/ADSK-US 
+DESCRIPTION:🏢 Autodesk\n📊 Symbol: ADSK\n🏭 Industry: Software\n📅 Fiscal quar
+	ter: Oct/2026\n💵 EPS forecast: $2.27\n💰 Market cap: $53\,441\,298\,000\n\n
+	📱 Open in Stocks app: stocks://?symbol=ADSK\n🌐 Yahoo Finance: https://fina
+	nce.yahoo.com/quote/ADSK\n\n— — —\nEarnings calendar by Beavern · https://
+	beavern.com\nMove your scattered records into one place and see the whole 
+	picture at a glance.
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Reminder
+DESCRIPTION:Earnings reminder
 TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:RGgvHn8IpLTnl1ysLxlOJ
-SUMMARY:Workday 发布财报
-DTSTAMP:20261217T111746Z
+UID:j6UJEoQl-Ph1Viq_Nrpdv
+SUMMARY:WDAY Workday\, Inc. earnings
+DTSTAMP:20261219T195527Z
 DTSTART;VALUE=DATE:20261124
-DESCRIPTION:财务季度：Oct/2026。\n代码：WDAY，公司：Workday，
-	行业: 信息技术。\n预计每股收益: $1.28，当前市值: $42\,43
-	5\,281\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=W
-	DAY \n在富途查看：https://www.futunn.com/hk/stock/WDAY-US 
+DESCRIPTION:🏢 Workday\, Inc.\n📊 Symbol: WDAY\n🏭 Industry: Software\n📅 Fisca
+	l quarter: Oct/2026\n💵 EPS forecast: $1.28\n💰 Market cap: $43\,194\,429\,0
+	00\n\n📱 Open in Stocks app: stocks://?symbol=WDAY\n🌐 Yahoo Finance: https:
+	//finance.yahoo.com/quote/WDAY\n\n— — —\nEarnings calendar by Beavern · ht
+	tps://beavern.com\nMove your scattered records into one place and see the 
+	whole picture at a glance.
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Reminder
+DESCRIPTION:Earnings reminder
 TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:QTqUTrM-WFharICCxMaK6
-SUMMARY:美元树 发布财报
-DTSTAMP:20261217T111746Z
-DTSTART;VALUE=DATE:20261124
-DESCRIPTION:财务季度：Oct/2026。\n代码：DLTR，公司：美元树
-	，行业: 非必需消费品。\n预计每股收益: $0.89，当前市值
-	: $26\,099\,374\,100。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://
-	?symbol=DLTR \n在富途查看：https://www.futunn.com/hk/stock/DLTR-US 
-STATUS:CONFIRMED
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ZNKim2aonXke5YKsayRM5
-SUMMARY:美满电子科技 发布财报
-DTSTAMP:20261217T111746Z
+UID:hRBzcfFWmhLsodBSMTOHP
+SUMMARY:MRVL Marvell Technology earnings
+DTSTAMP:20261219T195527Z
 DTSTART;VALUE=DATE:20261201
-DESCRIPTION:财务季度：Oct/2026。\n代码：MRVL，公司：美满电
-	子科技，行业: 信息技术。\n预计每股收益: $0.79，当前市
-	值: $127\,089\,115\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stock
-	s://?symbol=MRVL \n在富途查看：https://www.futunn.com/hk/stock/MRVL-
-	US 
+DESCRIPTION:🏢 Marvell Technology\n📊 Symbol: MRVL\n🏭 Industry: Semiconductor
+	s\n📅 Fiscal quarter: Oct/2026\n💵 EPS forecast: $0.79\n💰 Market cap: $127\,
+	089\,115\,000\n\n📱 Open in Stocks app: stocks://?symbol=MRVL\n🌐 Yahoo Fina
+	nce: https://finance.yahoo.com/quote/MRVL\n\n— — —\nEarnings calendar by B
+	eavern · https://beavern.com\nMove your scattered records into one place a
+	nd see the whole picture at a glance.
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Reminder
+DESCRIPTION:Earnings reminder
 TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:RKiUF2rRCmIlig3V0vARJ
-SUMMARY:Okta 发布财报
-DTSTAMP:20261217T111746Z
+UID:t7tw9hPoBum4ToUC3aVoc
+SUMMARY:CPRT Copart earnings
+DTSTAMP:20261219T195527Z
 DTSTART;VALUE=DATE:20261201
-DESCRIPTION:财务季度：Oct/2026。\n代码：OKTA，公司：Okta，行
-	业: 2020年12月21日。\n预计每股收益: $0.43，当前市值: $37\,
-	796\,286\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol
-	=OKTA \n在富途查看：https://www.futunn.com/hk/stock/OKTA-US 
+DESCRIPTION:🏢 Copart\n📊 Symbol: CPRT\n🏭 Industry: Retail\n📅 Fiscal quarter:
+	 Oct/2026\n💵 EPS forecast: $0.40\n💰 Market cap: $29\,597\,777\,900\n\n📱 Op
+	en in Stocks app: stocks://?symbol=CPRT\n🌐 Yahoo Finance: https://finance.
+	yahoo.com/quote/CPRT\n\n— — —\nEarnings calendar by Beavern · https://beav
+	ern.com\nMove your scattered records into one place and see the whole pict
+	ure at a glance.
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Reminder
+DESCRIPTION:Earnings reminder
 TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:fv07gQRUOWJidiVE7pTae
-SUMMARY:克帕特 发布财报
-DTSTAMP:20261217T111746Z
-DTSTART;VALUE=DATE:20261201
-DESCRIPTION:财务季度：Oct/2026。\n代码：CPRT，公司：克帕特
-	，行业: 工业。\n预计每股收益: $0.40，当前市值: $29\,597\,
-	777\,900。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=CPRT
-	 \n在富途查看：https://www.futunn.com/hk/stock/CPRT-US 
-STATUS:CONFIRMED
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:mvNGtdqRBeMCnj5YIABmR
-SUMMARY:新思科技 发布财报
-DTSTAMP:20261217T111746Z
+UID:i-Dwt6gZlDkIJA2siFmDP
+SUMMARY:SNPS Synopsys earnings
+DTSTAMP:20261219T195527Z
 DTSTART;VALUE=DATE:20261208
-DESCRIPTION:财务季度：Oct/2026。\n代码：SNPS，公司：新思科
-	技，行业: 信息技术。\n预计每股收益: $3.09，当前市值: $
-	80\,450\,978\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?sy
-	mbol=SNPS \n在富途查看：https://www.futunn.com/hk/stock/SNPS-US 
+DESCRIPTION:🏢 Synopsys\n📊 Symbol: SNPS\n🏭 Industry: Software\n📅 Fiscal quar
+	ter: Oct/2026\n💵 EPS forecast: $3.09\n💰 Market cap: $80\,450\,978\,000\n\n
+	📱 Open in Stocks app: stocks://?symbol=SNPS\n🌐 Yahoo Finance: https://fina
+	nce.yahoo.com/quote/SNPS\n\n— — —\nEarnings calendar by Beavern · https://
+	beavern.com\nMove your scattered records into one place and see the whole 
+	picture at a glance.
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Reminder
+DESCRIPTION:Earnings reminder
 TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:bERafD1KphaPbRpWEMY_e
-SUMMARY:露露柠檬 发布财报
-DTSTAMP:20261217T111746Z
-DTSTART;VALUE=DATE:20261208
-DESCRIPTION:财务季度：Oct/2026。\n代码：LULU，公司：露露柠
-	檬，行业: 非必需消费品。\n预计每股收益: $0.99，当前市
-	值: $10\,149\,701\,600。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks
-	://?symbol=LULU \n在富途查看：https://www.futunn.com/hk/stock/LULU-U
-	S 
-STATUS:CONFIRMED
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:X0Nmcenhqfg7ga5toCFWq
-SUMMARY:博通有限 发布财报
-DTSTAMP:20261217T111746Z
+UID:-N3A49Tz5aQ_oir3TdcyS
+SUMMARY:AVGO Broadcom earnings
+DTSTAMP:20261219T195527Z
 DTSTART;VALUE=DATE:20261209
-DESCRIPTION:财务季度：Oct/2026。\n代码：AVGO，公司：博通有
-	限，行业: 信息技术。\n预计每股收益: $3.45，当前市值: $
-	1\,510\,233\,340\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks:/
-	/?symbol=AVGO \n在富途查看：https://www.futunn.com/hk/stock/AVGO-US 
+DESCRIPTION:🏢 Broadcom\n📊 Symbol: AVGO\n🏭 Industry: Semiconductors\n📅 Fisca
+	l quarter: Oct/2026\n💵 EPS forecast: $3.45\n💰 Market cap: $1\,510\,233\,34
+	0\,000\n\n📱 Open in Stocks app: stocks://?symbol=AVGO\n🌐 Yahoo Finance: ht
+	tps://finance.yahoo.com/quote/AVGO\n\n— — —\nEarnings calendar by Beavern 
+	· https://beavern.com\nMove your scattered records into one place and see 
+	the whole picture at a glance.
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Reminder
+DESCRIPTION:Earnings reminder
 TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:kv_mu3he7fr_X_E3h1Wgc
-SUMMARY:Adobe 发布财报
-DTSTAMP:20261217T111746Z
+UID:RKQDbXa6W7c5d6AmJw7GL
+SUMMARY:ADBE Adobe Inc. earnings
+DTSTAMP:20261219T195527Z
 DTSTART;VALUE=DATE:20261209
-DESCRIPTION:财务季度：Nov/2026。\n代码：ADBE，公司：Adobe，
-	行业: 信息技术。\n预计每股收益: $5.11，当前市值: $80\,99
-	2\,518\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=A
-	DBE \n在富途查看：https://www.futunn.com/hk/stock/ADBE-US 
+DESCRIPTION:🏢 Adobe Inc.\n📊 Symbol: ADBE\n🏭 Industry: Software\n📅 Fiscal qu
+	arter: Nov/2026\n💵 EPS forecast: $5.11\n💰 Market cap: $80\,992\,518\,000\n
+	\n📱 Open in Stocks app: stocks://?symbol=ADBE\n🌐 Yahoo Finance: https://fi
+	nance.yahoo.com/quote/ADBE\n\n— — —\nEarnings calendar by Beavern · https:
+	//beavern.com\nMove your scattered records into one place and see the whol
+	e picture at a glance.
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Reminder
+DESCRIPTION:Earnings reminder
 TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:2uO6QRsr7iNggkSWw51nD
-SUMMARY:好市多 发布财报
-DTSTAMP:20261217T111746Z
+UID:fjgxt_Rh4RkDaacfTFbyf
+SUMMARY:COST Costco earnings
+DTSTAMP:20261219T195527Z
 DTSTART;VALUE=DATE:20261210
-DESCRIPTION:财务季度：Nov/2026。\n代码：COST，公司：好市多
-	，行业: 必需品。\n预计每股收益: $4.92，当前市值: $473\,2
-	45\,614\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=
-	COST \n在富途查看：https://www.futunn.com/hk/stock/COST-US 
+DESCRIPTION:🏢 Costco\n📊 Symbol: COST\n🏭 Industry: Department/Specialty Reta
+	il Stores\n📅 Fiscal quarter: Nov/2026\n💵 EPS forecast: $4.92\n💰 Market cap
+	: $473\,245\,614\,000\n\n📱 Open in Stocks app: stocks://?symbol=COST\n🌐 Ya
+	hoo Finance: https://finance.yahoo.com/quote/COST\n\n— — —\nEarnings calen
+	dar by Beavern · https://beavern.com\nMove your scattered records into one
+	 place and see the whole picture at a glance.
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Reminder
+DESCRIPTION:Earnings reminder
 TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dlJ98INvJ8XVcWk3zm9hf
-SUMMARY:美光科技 盘后发布财报
-DTSTAMP:20261217T111746Z
+UID:2kef7rODitJC7TNjSXCK5
+SUMMARY:MU Micron Technology earnings
+DTSTAMP:20261219T195527Z
 DTSTART;VALUE=DATE:20261217
-DESCRIPTION:财务季度：Nov/2026。\n代码：MU，公司：美光科技
-	，行业: 信息技术。\n预计每股收益: $38.22，当前市值: $84
-	1\,926\,970\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?sym
-	bol=MU \n在富途查看：https://www.futunn.com/hk/stock/MU-US 
+DESCRIPTION:🏢 Micron Technology\n📊 Symbol: MU\n🏭 Industry: Semiconductors\n
+	📅 Fiscal quarter: Nov/2026\n💵 EPS forecast: $38.23\n💰 Market cap: $973\,94
+	8\,910\,000\n\n📱 Open in Stocks app: stocks://?symbol=MU\n🌐 Yahoo Finance:
+	 https://finance.yahoo.com/quote/MU\n\n— — —\nEarnings calendar by Beavern
+	 · https://beavern.com\nMove your scattered records into one place and see
+	 the whole picture at a glance.
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Reminder
+DESCRIPTION:Earnings reminder
 TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:l4Ud3UNvktTjHooFlodSc
-SUMMARY:信达思 盘前发布财报
-DTSTAMP:20261217T111746Z
+UID:rJG4DBxWrM9Y4r6hqYTuN
+SUMMARY:CTAS Cintas earnings
+DTSTAMP:20261219T195527Z
 DTSTART;VALUE=DATE:20261217
-DESCRIPTION:财务季度：Nov/2026。\n代码：CTAS，公司：信达思
-	，行业: 工业。\n预计每股收益: $1.36，当前市值: $85\,978\,
-	669\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=CTAS
-	 \n在富途查看：https://www.futunn.com/hk/stock/CTAS-US 
+DESCRIPTION:🏢 Cintas\n📊 Symbol: CTAS\n🏭 Industry: Garments & Clothing\n📅 Fi
+	scal quarter: Nov/2026\n💵 EPS forecast: $1.36\n💰 Market cap: $89\,496\,756
+	\,000\n\n📱 Open in Stocks app: stocks://?symbol=CTAS\n🌐 Yahoo Finance: htt
+	ps://finance.yahoo.com/quote/CTAS\n\n— — —\nEarnings calendar by Beavern ·
+	 https://beavern.com\nMove your scattered records into one place and see t
+	he whole picture at a glance.
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Reminder
+DESCRIPTION:Earnings reminder
 TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ivbFShoSYovcf1minKZmx
-SUMMARY:沛齐 盘前发布财报
-DTSTAMP:20261217T111746Z
+UID:Eqdw3l_4Ms1ZCcyxd9vc0
+SUMMARY:PAYX Paychex (Pre-market) earnings
+DTSTAMP:20261219T195527Z
 DTSTART;VALUE=DATE:20261222
-DESCRIPTION:财务季度：Nov/2026。\n代码：PAYX，公司：沛齐，
-	行业: 信息技术。\n预计每股收益: $1.29，当前市值: $37\,86
-	9\,203\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=P
-	AYX \n在富途查看：https://www.futunn.com/hk/stock/PAYX-US 
+DESCRIPTION:🏢 Paychex\n📊 Symbol: PAYX\n🏭 Industry: Diversified Commercial S
+	ervices\n📅 Fiscal quarter: Nov/2026\n💵 EPS forecast: $1.29\n💰 Market cap: 
+	$38\,388\,933\,000\n⏰ Reporting: Pre-market\n\n📱 Open in Stocks app: stock
+	s://?symbol=PAYX\n🌐 Yahoo Finance: https://finance.yahoo.com/quote/PAYX\n\
+	n— — —\nEarnings calendar by Beavern · https://beavern.com\nMove your scat
+	tered records into one place and see the whole picture at a glance.
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Reminder
+DESCRIPTION:Earnings reminder
 TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
