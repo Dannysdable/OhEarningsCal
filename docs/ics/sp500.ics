@@ -6,104 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:S&P 500 Earnings Calendar
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:WCUMhmn1QYrTTITZc0RVp
-SUMMARY:WMT Walmart earnings
-DTSTAMP:20261219T195527Z
-DTSTART;VALUE=DATE:20261119
-DESCRIPTION:🏢 Walmart\n📊 Symbol: WMT\n🏭 Industry: Consumer Staples Merchand
-	ise Retail\n📅 Fiscal quarter: Oct/2026\n💵 EPS forecast: $0.64\n💰 Market ca
-	p: $999\,969\,390\,000\n\n📱 Open in Stocks app: stocks://?symbol=WMT\n🌐 Ya
-	hoo Finance: https://finance.yahoo.com/quote/WMT\n\n— — —\nEarnings calend
-	ar by Beavern · https://beavern.com\nMove your scattered records into one 
-	place and see the whole picture at a glance.
-STATUS:CONFIRMED
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Earnings reminder
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:dP_pLcW3vKpITxh4w0xKc
-SUMMARY:INTU Intuit earnings
-DTSTAMP:20261219T195527Z
-DTSTART;VALUE=DATE:20261119
-DESCRIPTION:🏢 Intuit\n📊 Symbol: INTU\n🏭 Industry: Application Software\n📅 F
-	iscal quarter: Oct/2026\n💵 EPS forecast: $2.47\n💰 Market cap: $82\,848\,50
-	6\,000\n\n📱 Open in Stocks app: stocks://?symbol=INTU\n🌐 Yahoo Finance: ht
-	tps://finance.yahoo.com/quote/INTU\n\n— — —\nEarnings calendar by Beavern 
-	· https://beavern.com\nMove your scattered records into one place and see 
-	the whole picture at a glance.
-STATUS:CONFIRMED
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Earnings reminder
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:pafE-AeFm6E6y-QkWp4kV
-SUMMARY:ROST Ross Stores earnings
-DTSTAMP:20261219T195527Z
-DTSTART;VALUE=DATE:20261119
-DESCRIPTION:🏢 Ross Stores\n📊 Symbol: ROST\n🏭 Industry: Apparel Retail\n📅 Fi
-	scal quarter: Oct/2026\n💵 EPS forecast: $1.85\n💰 Market cap: $70\,241\,354
-	\,000\n\n📱 Open in Stocks app: stocks://?symbol=ROST\n🌐 Yahoo Finance: htt
-	ps://finance.yahoo.com/quote/ROST\n\n— — —\nEarnings calendar by Beavern ·
-	 https://beavern.com\nMove your scattered records into one place and see t
-	he whole picture at a glance.
-STATUS:CONFIRMED
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Earnings reminder
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:N8JE-F36ZLqNxIAIuQ-Hv
-SUMMARY:KEYS Keysight Technologies earnings
-DTSTAMP:20261219T195527Z
-DTSTART;VALUE=DATE:20261119
-DESCRIPTION:🏢 Keysight Technologies\n📊 Symbol: KEYS\n🏭 Industry: Electronic
-	 Equipment & Instruments\n📅 Fiscal quarter: Oct/2026\n💵 EPS forecast: $3.0
-	9\n💰 Market cap: $47\,910\,277\,000\n\n📱 Open in Stocks app: stocks://?sym
-	bol=KEYS\n🌐 Yahoo Finance: https://finance.yahoo.com/quote/KEYS\n\n— — —\n
-	Earnings calendar by Beavern · https://beavern.com\nMove your scattered re
-	cords into one place and see the whole picture at a glance.
-STATUS:CONFIRMED
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Earnings reminder
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:3yZQSyYLaz4996RXrcms6
-SUMMARY:WSM Williams-Sonoma\, Inc. earnings
-DTSTAMP:20261219T195527Z
-DTSTART;VALUE=DATE:20261119
-DESCRIPTION:🏢 Williams-Sonoma\, Inc.\n📊 Symbol: WSM\n🏭 Industry: Homefurnis
-	hing Retail\n📅 Fiscal quarter: Oct/2026\n💵 EPS forecast: $2.18\n💰 Market c
-	ap: $25\,989\,152\,800\n\n📱 Open in Stocks app: stocks://?symbol=WSM\n🌐 Ya
-	hoo Finance: https://finance.yahoo.com/quote/WSM\n\n— — —\nEarnings calend
-	ar by Beavern · https://beavern.com\nMove your scattered records into one 
-	place and see the whole picture at a glance.
-STATUS:CONFIRMED
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Earnings reminder
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:m2jg20HOigcmg3QK0Yo2T
+UID:8UUEfn1UPG_t60xM5UdlR
 SUMMARY:CRWD CrowdStrike earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261123
 DESCRIPTION:🏢 CrowdStrike\n📊 Symbol: CRWD\n🏭 Industry: Systems Software\n📅 
 	Fiscal quarter: Oct/2026\n💵 EPS forecast: $0\n💰 Market cap: $213\,971\,665
@@ -120,9 +25,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:FCy48g9lx9VahpE9cKMEu
+UID:dfEI2XayVX58bC4KmLB6b
 SUMMARY:HPE Hewlett Packard Enterprise earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261123
 DESCRIPTION:🏢 Hewlett Packard Enterprise\n📊 Symbol: HPE\n🏭 Industry: Techno
 	logy Hardware\, Storage & Peripherals\n📅 Fiscal quarter: Oct/2026\n💵 EPS f
@@ -139,9 +44,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:L0gN-1HJpFq7qA4M2Aj9I
+UID:SLr5zPYwU41exq6SL-3Kl
 SUMMARY:A Agilent Technologies earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261123
 DESCRIPTION:🏢 Agilent Technologies\n📊 Symbol: A\n🏭 Industry: Life Sciences 
 	Tools & Services\n📅 Fiscal quarter: Oct/2026\n💵 EPS forecast: $1.72\n💰 Mar
@@ -158,9 +63,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:66AiI91d2ZQNMZ8zEd7Ak
+UID:OsU-PCJDIvtPHOO9z_jxE
 SUMMARY:J Jacobs Solutions earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261123
 DESCRIPTION:🏢 Jacobs Solutions\n📊 Symbol: J\n🏭 Industry: Construction & Eng
 	ineering\n📅 Fiscal quarter: Sep/2026\n💵 EPS forecast: $2.11\n💰 Market cap:
@@ -177,9 +82,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:-veThJsS2SIyXDWl8kiKt
+UID:v3Kq7dsB0dH9pjsbmJWuH
 SUMMARY:DELL Dell Technologies earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261124
 DESCRIPTION:🏢 Dell Technologies\n📊 Symbol: DELL\n🏭 Industry: Technology Har
 	dware\, Storage & Peripherals\n📅 Fiscal quarter: Oct/2026\n💵 EPS forecast:
@@ -196,9 +101,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:l-3aJNYfKNFBY1bQae6Pz
+UID:9ujfdPLH-T6GkdvDdRFjX
 SUMMARY:ADI Analog Devices earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261124
 DESCRIPTION:🏢 Analog Devices\n📊 Symbol: ADI\n🏭 Industry: Semiconductors\n📅 
 	Fiscal quarter: Oct/2026\n💵 EPS forecast: $3.89\n💰 Market cap: $151\,644\,
@@ -215,9 +120,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:OaRfd3kHslON19_inPN9x
+UID:ybU61yomBCvMeyDal3Ac3
 SUMMARY:MDT Medtronic earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261124
 DESCRIPTION:🏢 Medtronic\n📊 Symbol: MDT\n🏭 Industry: Health Care Equipment\n
 	📅 Fiscal quarter: Oct/2026\n💵 EPS forecast: $1.34\n💰 Market cap: $122\,963
@@ -234,9 +139,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:5SW-s6jgk5m45hDC9ps0b
+UID:kwKYHe6Nt-i9alynebptc
 SUMMARY:ADSK Autodesk earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261124
 DESCRIPTION:🏢 Autodesk\n📊 Symbol: ADSK\n🏭 Industry: Application Software\n📅
 	 Fiscal quarter: Oct/2026\n💵 EPS forecast: $2.27\n💰 Market cap: $53\,441\,
@@ -253,9 +158,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sVq6YKfGl_iGkmNqsY-kU
+UID:YwDkJCTD6RIsRHEYIO2m-
 SUMMARY:WDAY Workday\, Inc. earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261124
 DESCRIPTION:🏢 Workday\, Inc.\n📊 Symbol: WDAY\n🏭 Industry: Application Softw
 	are\n📅 Fiscal quarter: Oct/2026\n💵 EPS forecast: $1.28\n💰 Market cap: $43\
@@ -272,9 +177,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:G3c9e2UVCiKdsQn61l50C
+UID:E2K9Z2yECML48i_1Yvnvx
 SUMMARY:DLTR Dollar Tree earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261124
 DESCRIPTION:🏢 Dollar Tree\n📊 Symbol: DLTR\n🏭 Industry: Consumer Staples Mer
 	chandise Retail\n📅 Fiscal quarter: Oct/2026\n💵 EPS forecast: $0.89\n💰 Mark
@@ -291,9 +196,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:j7iDTqdcdhcdB60U8Zl7h
+UID:d8bkyMo_0rtTR6Nce7lPH
 SUMMARY:HPQ HP Inc. earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261124
 DESCRIPTION:🏢 HP Inc.\n📊 Symbol: HPQ\n🏭 Industry: Technology Hardware\, Sto
 	rage & Peripherals\n📅 Fiscal quarter: Oct/2026\n💵 EPS forecast: $0.74\n💰 M
@@ -310,9 +215,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:E3Ux8VDxLPWjrGsMjEdcn
+UID:CLXnV6jqzPbqPSzz1r8fJ
 SUMMARY:BBY Best Buy earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261124
 DESCRIPTION:🏢 Best Buy\n📊 Symbol: BBY\n🏭 Industry: Computer & Electronics R
 	etail\n📅 Fiscal quarter: Oct/2026\n💵 EPS forecast: $1.48\n💰 Market cap: $2
@@ -329,9 +234,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:F-60CQO5m77IINq4KMHU4
+UID:1VGVALqzPRqQ8egjyIOJ-
 SUMMARY:SJM J.M. Smucker Company (The) earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261124
 DESCRIPTION:🏢 J.M. Smucker Company (The)\n📊 Symbol: SJM\n🏭 Industry: Packag
 	ed Foods & Meats\n📅 Fiscal quarter: Oct/2026\n💵 EPS forecast: $2.57\n💰 Mar
@@ -348,9 +253,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:UD7E--FiuHYMUITLit-qB
+UID:XZZEl6VZjJ_KorpwUiaaW
 SUMMARY:DE Deere & Company earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261125
 DESCRIPTION:🏢 Deere & Company\n📊 Symbol: DE\n🏭 Industry: Agricultural & Far
 	m Machinery\n📅 Fiscal quarter: Oct/2026\n💵 EPS forecast: $4.07\n💰 Market c
@@ -367,9 +272,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:0-Jg2Q7ZKVRqTTbzcZD1A
+UID:zJHnf72-JoRUHvy_kjVD0
 SUMMARY:MRVL Marvell Technology earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261201
 DESCRIPTION:🏢 Marvell Technology\n📊 Symbol: MRVL\n🏭 Industry: Semiconductor
 	s\n📅 Fiscal quarter: Oct/2026\n💵 EPS forecast: $0.79\n💰 Market cap: $127\,
@@ -386,9 +291,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:YNz2SXpfDpzUwikgNNk5j
+UID:IeydP0a8ELnh1g9xAa2ED
 SUMMARY:OKTA Okta\, Inc. earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261201
 DESCRIPTION:🏢 Okta\, Inc.\n📊 Symbol: OKTA\n🏭 Industry: Application Software
 	\n📅 Fiscal quarter: Oct/2026\n💵 EPS forecast: $0.43\n💰 Market cap: $37\,79
@@ -405,9 +310,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gnOlqPbMrsgI3cKNtYWIr
+UID:_JMAmwDUpdd0Jd2pBMHBC
 SUMMARY:NTAP NetApp earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261201
 DESCRIPTION:🏢 NetApp\n📊 Symbol: NTAP\n🏭 Industry: Technology Hardware\, Sto
 	rage & Peripherals\n📅 Fiscal quarter: Oct/2026\n💵 EPS forecast: $2.14\n💰 M
@@ -424,9 +329,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:VV069AmSCDqJNjP22PoR9
+UID:aSOO_t3-Ysyp_JqaXdgbP
 SUMMARY:CPRT Copart earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261201
 DESCRIPTION:🏢 Copart\n📊 Symbol: CPRT\n🏭 Industry: Diversified Support Servi
 	ces\n📅 Fiscal quarter: Oct/2026\n💵 EPS forecast: $0.40\n💰 Market cap: $29\
@@ -443,9 +348,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:U7PjJanoUIxtZ-rBvMR8F
+UID:Gi3PtEHM53HIgoTUEYAmA
 SUMMARY:CRM Salesforce earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261202
 DESCRIPTION:🏢 Salesforce\n📊 Symbol: CRM\n🏭 Industry: Application Software\n
 	📅 Fiscal quarter: Oct/2026\n💵 EPS forecast: $2.41\n💰 Market cap: $158\,320
@@ -462,9 +367,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:R7S1xeVWZpZi_0Dl6_B93
+UID:bjS01wr2CXXMLKZOjXm9w
 SUMMARY:VEEV Veeva Systems earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261203
 DESCRIPTION:🏢 Veeva Systems\n📊 Symbol: VEEV\n🏭 Industry: Health Care Techno
 	logy\n📅 Fiscal quarter: Oct/2026\n💵 EPS forecast: $1.68\n💰 Market cap: $43
@@ -481,9 +386,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:8mH3Sh2AQjQl3RFCpFzpx
+UID:F6w2S7q6G0p_SN2L6QWjq
 SUMMARY:KR Kroger earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261203
 DESCRIPTION:🏢 Kroger\n📊 Symbol: KR\n🏭 Industry: Food Retail\n📅 Fiscal quart
 	er: Oct/2026\n💵 EPS forecast: $1.16\n💰 Market cap: $40\,012\,386\,000\n\n📱
@@ -500,9 +405,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:NEfaZFR-blp6eLH2PJTdW
+UID:wHBHyvO922qdL8FQbJlLl
 SUMMARY:DG Dollar General earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261203
 DESCRIPTION:🏢 Dollar General\n📊 Symbol: DG\n🏭 Industry: Consumer Staples Me
 	rchandise Retail\n📅 Fiscal quarter: Oct/2026\n💵 EPS forecast: $1.41\n💰 Mar
@@ -519,9 +424,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:HKuiaG3fucsho6ATptORz
+UID:_sO8DXgbPQxsYiTOo0Ydh
 SUMMARY:ULTA Ulta Beauty earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261203
 DESCRIPTION:🏢 Ulta Beauty\n📊 Symbol: ULTA\n🏭 Industry: Other Specialty Reta
 	il\n📅 Fiscal quarter: Oct/2026\n💵 EPS forecast: $5.71\n💰 Market cap: $27\,
@@ -538,9 +443,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:YOERSF8qzJk9a7solM8Q7
+UID:OjOCvZCLbuUT12L22Tzk6
 SUMMARY:BF.B Brown–Forman earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261203
 DESCRIPTION:🏢 Brown–Forman\n📊 Symbol: BF.B\n🏭 Industry: Distillers & Vintne
 	rs\n📅 Fiscal quarter: Oct/2026\n💵 EPS forecast: $0.46\n💰 Market cap: $13\,
@@ -557,9 +462,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:fhD2QuCtGxNUSJMBlY68p
+UID:29ejapKt7fo46hIhZhqvv
 SUMMARY:COO Cooper Companies (The) earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261203
 DESCRIPTION:🏢 Cooper Companies (The)\n📊 Symbol: COO\n🏭 Industry: Health Car
 	e Supplies\n📅 Fiscal quarter: Oct/2026\n💵 EPS forecast: $1.07\n💰 Market ca
@@ -576,9 +481,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dzgV5VgLmeHMM4GimGctF
+UID:CVFeEnv3I3248y0QBR0Nn
 SUMMARY:HRL Hormel Foods earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261203
 DESCRIPTION:🏢 Hormel Foods\n📊 Symbol: HRL\n🏭 Industry: Packaged Foods & Mea
 	ts\n📅 Fiscal quarter: Oct/2026\n💵 EPS forecast: $0.38\n💰 Market cap: $10\,
@@ -595,9 +500,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:0GUe3WcG3QMjXYir4M3y_
+UID:_cQ0dZbSzY5ujKY1Cmhib
 SUMMARY:SNPS Synopsys earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261208
 DESCRIPTION:🏢 Synopsys\n📊 Symbol: SNPS\n🏭 Industry: Application Software\n📅
 	 Fiscal quarter: Oct/2026\n💵 EPS forecast: $3.09\n💰 Market cap: $80\,450\,
@@ -614,9 +519,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:WlyLiWYmeQ5s8ENU8DH-D
+UID:DnJExrW1jcOyZFng0DvRR
 SUMMARY:AZO AutoZone earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261208
 DESCRIPTION:🏢 AutoZone\n📊 Symbol: AZO\n🏭 Industry: Automotive Retail\n📅 Fis
 	cal quarter: Nov/2026\n💵 EPS forecast: $36.06\n💰 Market cap: $48\,588\,009
@@ -633,9 +538,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:UZFU7k_lIKfqgZdSAr6fi
+UID:6uPjFERRxWkKVjAqepZDt
 SUMMARY:CASY Casey's earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261208
 DESCRIPTION:🏢 Casey's\n📊 Symbol: CASY\n🏭 Industry: Food Retail\n📅 Fiscal qu
 	arter: Oct/2026\n💵 EPS forecast: $5.78\n💰 Market cap: $26\,629\,799\,900\n
@@ -652,9 +557,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:l-zhrJObH7lQFC-4lMfa3
+UID:TdJqyWCP-0E67540aiZ5V
 SUMMARY:LULU Lululemon Athletica earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261208
 DESCRIPTION:🏢 Lululemon Athletica\n📊 Symbol: LULU\n🏭 Industry: Apparel\, Ac
 	cessories & Luxury Goods\n📅 Fiscal quarter: Oct/2026\n💵 EPS forecast: $0.9
@@ -671,9 +576,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:9d5Db1dRKP0X3_8hNWLNJ
+UID:CqL8OWbi7m9DEiFNQ-4PH
 SUMMARY:AVGO Broadcom earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261209
 DESCRIPTION:🏢 Broadcom\n📊 Symbol: AVGO\n🏭 Industry: Semiconductors\n📅 Fisca
 	l quarter: Oct/2026\n💵 EPS forecast: $3.45\n💰 Market cap: $1\,510\,233\,34
@@ -690,9 +595,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:7vp1E2Wva1NwRadqxAeBn
+UID:JvjUFm4EfABYAnwthfblK
 SUMMARY:ADBE Adobe Inc. earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261209
 DESCRIPTION:🏢 Adobe Inc.\n📊 Symbol: ADBE\n🏭 Industry: Application Software\
 	n📅 Fiscal quarter: Nov/2026\n💵 EPS forecast: $5.11\n💰 Market cap: $80\,992
@@ -709,9 +614,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:WVH9ai8GEAK16WBPtH1n6
+UID:hRbg2WrR-vK52Vm8gkEDm
 SUMMARY:COST Costco earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261210
 DESCRIPTION:🏢 Costco\n📊 Symbol: COST\n🏭 Industry: Consumer Staples Merchand
 	ise Retail\n📅 Fiscal quarter: Nov/2026\n💵 EPS forecast: $4.92\n💰 Market ca
@@ -728,9 +633,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:AQWausqKPZpP6YSD_EsRf
+UID:DkBLblbmEHsRPNgwl0ZJs
 SUMMARY:CIEN Ciena earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261210
 DESCRIPTION:🏢 Ciena\n📊 Symbol: CIEN\n🏭 Industry: Communications Equipment\n
 	📅 Fiscal quarter: Oct/2026\n💵 EPS forecast: $1.77\n💰 Market cap: $33\,122\
@@ -747,9 +652,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:vdrGmDZtsW5oQWKTWdTxR
+UID:8zZMy54cFkx-7uqn_v9ps
 SUMMARY:ORCL Oracle Corporation (After-hours) earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261214
 DESCRIPTION:🏢 Oracle Corporation\n📊 Symbol: ORCL\n🏭 Industry: Application S
 	oftware\n📅 Fiscal quarter: Nov/2026\n💵 EPS forecast: $1.56\n💰 Market cap: 
@@ -766,9 +671,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:kVmOln4MXAj-VQQzgGfg8
+UID:yovTDIJUNQw7g_9Q0nfJ4
 SUMMARY:NDSN Nordson Corporation earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261215
 DESCRIPTION:🏢 Nordson Corporation\n📊 Symbol: NDSN\n🏭 Industry: Industrial M
 	achinery & Supplies & Components\n📅 Fiscal quarter: Oct/2026\n💵 EPS foreca
@@ -785,9 +690,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:xbsfU5sde9_jXB97pijc7
+UID:0LD6aa4-B2-nJDeZZagIg
 SUMMARY:JBL Jabil earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261216
 DESCRIPTION:🏢 Jabil\n📊 Symbol: JBL\n🏭 Industry: Electronic Manufacturing Se
 	rvices\n📅 Fiscal quarter: Nov/2026\n💵 EPS forecast: $3.54\n💰 Market cap: $
@@ -804,9 +709,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:KTBImX8mMjJS5ts6mQmgW
+UID:4kz6dJx4MvkGbGia9E05r
 SUMMARY:LEN Lennar earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261216
 DESCRIPTION:🏢 Lennar\n📊 Symbol: LEN\n🏭 Industry: Homebuilding\n📅 Fiscal qua
 	rter: Nov/2026\n💵 EPS forecast: $1.44\n💰 Market cap: $16\,636\,363\,800\n\
@@ -823,9 +728,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:WJImjzzc1OONc4P2EZYs_
+UID:XUrnug7b9LJcTlp1FSB2n
 SUMMARY:MU Micron Technology earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261217
 DESCRIPTION:🏢 Micron Technology\n📊 Symbol: MU\n🏭 Industry: Semiconductors\n
 	📅 Fiscal quarter: Nov/2026\n💵 EPS forecast: $38.23\n💰 Market cap: $973\,94
@@ -842,9 +747,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ojpO3ePfUanjZJRfLO68o
+UID:6tcAYSDrQ79gXwmesLPgR
 SUMMARY:ACN Accenture earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261217
 DESCRIPTION:🏢 Accenture\n📊 Symbol: ACN\n🏭 Industry: IT Consulting & Other S
 	ervices\n📅 Fiscal quarter: Nov/2026\n💵 EPS forecast: $3.90\n💰 Market cap: 
@@ -861,9 +766,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:_QhasHz5aFPbHZMYf6SeF
+UID:S9fvllgWBhGU84vtxmd6n
 SUMMARY:CTAS Cintas earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261217
 DESCRIPTION:🏢 Cintas\n📊 Symbol: CTAS\n🏭 Industry: Diversified Support Servi
 	ces\n📅 Fiscal quarter: Nov/2026\n💵 EPS forecast: $1.36\n💰 Market cap: $89\
@@ -880,9 +785,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:7guL3m8kHSyu_wV0cNLzC
+UID:OCAhjznPYdtg3Sr65oZwy
 SUMMARY:NKE Nike\, Inc. earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261217
 DESCRIPTION:🏢 Nike\, Inc.\n📊 Symbol: NKE\n🏭 Industry: Apparel\, Accessories
 	 & Luxury Goods\n📅 Fiscal quarter: Nov/2026\n💵 EPS forecast: $0.36\n💰 Mark
@@ -899,9 +804,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:snWAGd0frkIinSvJlaXRA
+UID:xtqWol2dc6CY-xFpWdGTv
 SUMMARY:GIS General Mills earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261217
 DESCRIPTION:🏢 General Mills\n📊 Symbol: GIS\n🏭 Industry: Packaged Foods & Me
 	ats\n📅 Fiscal quarter: Nov/2026\n💵 EPS forecast: $0.95\n💰 Market cap: $16\
@@ -918,9 +823,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:t4wEFFpib9HnSc4ZNpAb4
+UID:7mXmpxvBFZcdkMWLjOh5i
 SUMMARY:FDS FactSet earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261217
 DESCRIPTION:🏢 FactSet\n📊 Symbol: FDS\n🏭 Industry: Financial Exchanges & Dat
 	a\n📅 Fiscal quarter: Nov/2026\n💵 EPS forecast: $5.03\n💰 Market cap: $10\,4
@@ -937,9 +842,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:_fmLPYnoMXvJIN5paHqC9
+UID:Mi_VPljyZtjg0WSq7XhxO
 SUMMARY:CCL Carnival Corporation earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261218
 DESCRIPTION:🏢 Carnival Corporation\n📊 Symbol: CCL\n🏭 Industry: Hotels\, Res
 	orts & Cruise Lines\n📅 Fiscal quarter: Nov/2026\n💵 EPS forecast: $0.23\n💰 
@@ -956,9 +861,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:twuGyNNY29YTYD7C1q_9I
+UID:1b4UUtopnKm2Q-oSo6L6N
 SUMMARY:DRI Darden Restaurants earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261218
 DESCRIPTION:🏢 Darden Restaurants\n📊 Symbol: DRI\n🏭 Industry: Restaurants\n📅
 	 Fiscal quarter: Nov/2026\n💵 EPS forecast: $2.26\n💰 Market cap: $26\,193\,
@@ -975,9 +880,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ZAiGDlf1HgHs2Kkb_e9mN
+UID:68tbesLeh4dlNbPc4_BFT
 SUMMARY:PAYX Paychex (Pre-market) earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20261222
 DESCRIPTION:🏢 Paychex\n📊 Symbol: PAYX\n🏭 Industry: Human Resource & Employm
 	ent Services\n📅 Fiscal quarter: Nov/2026\n💵 EPS forecast: $1.29\n💰 Market 
@@ -994,9 +899,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:5pFnwMvgAa9mMr64Kp9uu
+UID:KUOJg4AvQcVRzCHigjVFO
 SUMMARY:STZ Constellation Brands (After-hours) earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20270106
 DESCRIPTION:🏢 Constellation Brands\n📊 Symbol: STZ\n🏭 Industry: Distillers &
 	 Vintners\n📅 Fiscal quarter: Nov/2026\n💵 EPS forecast: $2.74\n💰 Market cap
@@ -1013,9 +918,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ANiaiQUY33RUweXlEDc4G
+UID:Qtw-j5JLCtMO6s4P1r9ii
 SUMMARY:BNY BNY Mellon earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20270112
 DESCRIPTION:🏢 BNY Mellon\n📊 Symbol: BNY\n🏭 Industry: Asset Management & Cus
 	tody Banks\n📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $2.36\n💰 Market ca
@@ -1032,9 +937,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:shosRgEcxzjvcM3OU87Ak
+UID:m5LMl12XVBWCHTI7KJDVC
 SUMMARY:DAL Delta Air Lines earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20270112
 DESCRIPTION:🏢 Delta Air Lines\n📊 Symbol: DAL\n🏭 Industry: Passenger Airline
 	s\n📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $1.41\n💰 Market cap: $52\,7
@@ -1051,9 +956,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:orUvAqHtTPR4ufhRPI9Mc
+UID:-ZdthBvATgImdRfRX4CPH
 SUMMARY:JPM JPMorgan Chase (Pre-market) earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20270114
 DESCRIPTION:🏢 JPMorgan Chase\n📊 Symbol: JPM\n🏭 Industry: Diversified Banks\
 	n📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $5.91\n💰 Market cap: $799\,07
@@ -1070,9 +975,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:mo2A4a4AjXWfWzH6TI3PW
+UID:vu2LxzSp-C3hPIoEDD8vn
 SUMMARY:WFC Wells Fargo (Pre-market) earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20270114
 DESCRIPTION:🏢 Wells Fargo\n📊 Symbol: WFC\n🏭 Industry: Diversified Banks\n📅 
 	Fiscal quarter: Dec/2026\n💵 EPS forecast: $1.85\n💰 Market cap: $230\,992\,
@@ -1089,9 +994,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:3xynIquijNf2sAoB-e74O
+UID:S2q25ns-KM7UncfF_FDRT
 SUMMARY:C Citigroup (Pre-market) earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20270114
 DESCRIPTION:🏢 Citigroup\n📊 Symbol: C\n🏭 Industry: Diversified Banks\n📅 Fisc
 	al quarter: Dec/2026\n💵 EPS forecast: $2.39\n💰 Market cap: $179\,208\,503\
@@ -1108,9 +1013,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dAFKX9LsHPa3K8Ca7bZ7u
+UID:Mmt1t8cNntiijKBKAsDcm
 SUMMARY:BAC Bank of America (Pre-market) earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20270115
 DESCRIPTION:🏢 Bank of America\n📊 Symbol: BAC\n🏭 Industry: Diversified Banks
 	\n📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $1.12\n💰 Market cap: $318\,1
@@ -1127,9 +1032,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ApuDtpJhkxezmyTWpDFOM
+UID:_ASpVReyfZJO3S3jRMzep
 SUMMARY:USB U.S. Bancorp (Pre-market) earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20270115
 DESCRIPTION:🏢 U.S. Bancorp\n📊 Symbol: USB\n🏭 Industry: Diversified Banks\n📅
 	 Fiscal quarter: Dec/2026\n💵 EPS forecast: $1.41\n💰 Market cap: $80\,761\,
@@ -1146,9 +1051,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:mexz4395zfuTdqLoUy946
+UID:TvnNDERue1WW68Os3wCvi
 SUMMARY:PNC PNC Financial Services (Pre-market) earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20270115
 DESCRIPTION:🏢 PNC Financial Services\n📊 Symbol: PNC\n🏭 Industry: Diversifie
 	d Banks\n📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $5.09\n💰 Market cap: 
@@ -1165,9 +1070,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:KzE40l18ywJrHIplzRfry
+UID:bNYv4bm-i1Gakxae_uAI5
 SUMMARY:STT State Street Corporation (Pre-market) earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20270115
 DESCRIPTION:🏢 State Street Corporation\n📊 Symbol: STT\n🏭 Industry: Asset Ma
 	nagement & Custody Banks\n📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $3.6
@@ -1185,9 +1090,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:BjljGLvNVMYqe9_XBLeJa
+UID:_LeS6vDH5tsr4u6-4TMB7
 SUMMARY:MTB M&T Bank earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20270115
 DESCRIPTION:🏢 M&T Bank\n📊 Symbol: MTB\n🏭 Industry: Regional Banks\n📅 Fiscal
 	 quarter: Dec/2026\n💵 EPS forecast: $5\n💰 Market cap: $26\,959\,935\,500\n
@@ -1204,9 +1109,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:O3wiGG3TgN2DA1Dl3EnLK
+UID:ydFjSYsPncEftf5Of4n7v
 SUMMARY:CFG Citizens Financial Group (Pre-market) earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20270115
 DESCRIPTION:🏢 Citizens Financial Group\n📊 Symbol: CFG\n🏭 Industry: Regional
 	 Banks\n📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $1.48\n💰 Market cap: $
@@ -1223,9 +1128,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:SjV_61hJ8qRHtqtR7chNJ
+UID:by5QwKsw457053BkoCvMx
 SUMMARY:RF Regions Financial Corporation earnings
-DTSTAMP:20261219T195527Z
+DTSTAMP:20261220T101822Z
 DTSTART;VALUE=DATE:20270115
 DESCRIPTION:🏢 Regions Financial Corporation\n📊 Symbol: RF\n🏭 Industry: Regi
 	onal Banks\n📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $0.70\n💰 Market ca
