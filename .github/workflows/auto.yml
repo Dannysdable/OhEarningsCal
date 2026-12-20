@@ -2,49 +2,116 @@ name: Auto Updater
 
 on:
   schedule:
-    - cron: '34 4,16 * * *' # every day at 4:34 and 16:34
+    - cron: '34 4,16 * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/auto.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: earnings-calendar-main
+  cancel-in-progress: false
 
 jobs:
   run-scripts:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     environment: OhEarningsCal
     steps:
-    - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-    - name: Reset local changes
-      run: |
-        git fetch origin main
-        git reset --hard origin/main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
 
-    - name: Set up Node.js
-      uses: actions/setup-node@v4
-      with:
-        node-version: '20'
+      - name: Fetch from Nasdaq and build original calendars
+        id: direct
+        continue-on-error: true
+        env:
+          SHOULD_GEN_SELECTED: ${{ vars.SHOULD_GEN_SELECTED }}
+          SHOULD_GEN_ALL: ${{ vars.SHOULD_GEN_ALL }}
+        run: |
+          timeout 90s npm install --no-audit --no-fund
+          timeout 120s node ./api/github_get.js
+          timeout 30s node ./api/github_gen.js
 
-    - name: Install dependencies
-      run: npm install
+      - name: Stage original calendars
+        if: steps.direct.outcome == 'success'
+        run: git add -- docs/ics storedData
 
-    - name: Run fetchEarningsCalendarData script
-      run: node ./api/github_get.js
-      env:
-        SHOULD_GEN_SELECTED: ${{ vars.SHOULD_GEN_SELECTED }}
-        SHOULD_GEN_ALL: ${{ vars.SHOULD_GEN_ALL }}
+      - name: Verify and stage public index calendar fallback
+        if: steps.direct.outcome == 'failure'
+        shell: bash
+        run: |
+          echo "::warning::Direct Nasdaq refresh failed. Updating only Nasdaq-100 and S&P 500 from the public OhEarningsCal upstream."
+          stage="$(mktemp -d)"
+          trap 'rm -rf "$stage"' EXIT
+          for feed in nasdaq100 sp500; do
+            curl --fail --silent --show-error --max-time 20 --retry 2 --retry-max-time 50 \
+              --output "$stage/$feed.ics" "https://earnings.beavern.com/ics/$feed.ics"
+          done
+          python3 - "$stage" <<'PY'
+          from datetime import datetime, timedelta, timezone
+          from pathlib import Path
+          import re
+          import shutil
+          import sys
 
-    - name: Waiting for 10 seconds
-      run: sleep 10
+          stage = Path(sys.argv[1])
+          dest = Path("docs/ics")
+          now = datetime.now(timezone.utc)
+          feeds = {"nasdaq100": "NASDAQ 100", "sp500": "S&P 500"}
 
-    - name: Run genAllIcs script
-      run: node ./api/github_gen.js
-      env:
-        SHOULD_GEN_SELECTED: ${{ vars.SHOULD_GEN_SELECTED }}
-        SHOULD_GEN_ALL: ${{ vars.SHOULD_GEN_ALL }}
+          def parse_stamps(lines):
+              return [
+                  datetime.strptime(line[8:], "%Y%m%dT%H%M%SZ").replace(tzinfo=timezone.utc)
+                  for line in lines if line.startswith("DTSTAMP:")
+              ]
 
-    - name: Commit files
-      run: |
-        git config --local user.email "action@github.com"
-        git config --local user.name "GitHub Action"
-        git add -A
-        CURRENT_DATE=$(date +"%Y-%m-%d")
-        git commit -m "Bot auto update - $CURRENT_DATE" -a || echo "No changes to commit"
-        git push --force
+          for name, label in feeds.items():
+              lines = (stage / f"{name}.ics").read_text(encoding="utf-8").splitlines()
+              blocks = re.findall(r"^BEGIN:VEVENT\n(.*?)^END:VEVENT$", "\n".join(lines), re.MULTILINE | re.DOTALL)
+              titles = " ".join(line for line in lines if line.startswith(("X-WR-CALNAME:", "PRODID:")))
+              if (
+                  not lines or lines[0] != "BEGIN:VCALENDAR" or lines[-1] != "END:VCALENDAR"
+                  or "VERSION:2.0" not in lines
+                  or not blocks or len(blocks) != lines.count("BEGIN:VEVENT")
+                  or len(blocks) != lines.count("END:VEVENT")
+                  or label.lower().replace(" ", "") not in titles.lower().replace(" ", "").replace("-", "")
+              ):
+                  raise SystemExit(f"{name}: invalid or unexpected iCalendar feed")
+              uids = set()
+              stamps = []
+              for block in blocks:
+                  event = block.splitlines()
+                  uid = next((line[4:] for line in event if line.startswith("UID:")), "")
+                  if not uid or uid in uids or not any(line.startswith(("DTSTART:", "DTSTART;")) for line in event):
+                      raise SystemExit(f"{name}: missing event date or invalid UID")
+                  uids.add(uid)
+                  stamps.extend(parse_stamps(event))
+              if len(stamps) != len(blocks) or max(stamps) < now - timedelta(hours=48) or max(stamps) > now + timedelta(minutes=10):
+                  raise SystemExit(f"{name}: missing, stale or future publication timestamp")
+              previous = dest / f"{name}.ics"
+              previous_stamps = parse_stamps(previous.read_text(encoding="utf-8").splitlines()) if previous.exists() else []
+              if previous_stamps and max(stamps) < max(previous_stamps):
+                  raise SystemExit(f"{name}: fallback would replace a newer published calendar")
+              print(f"{name}: {len(blocks)} events, latest upstream timestamp {max(stamps).isoformat()}")
+
+          for name in feeds:
+              shutil.copyfile(stage / f"{name}.ics", dest / f"{name}.ics")
+          PY
+          git add -- docs/ics/nasdaq100.ics docs/ics/sp500.ics
+
+      - name: Publish only staged changes
+        run: |
+          if git diff --cached --quiet; then
+            echo "No verified calendar changes to publish"
+            exit 0
+          fi
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "github-actions[bot]"
+          git commit -m "Update earnings calendars"
+          git push origin HEAD:main
