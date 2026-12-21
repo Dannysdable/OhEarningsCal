@@ -6,9 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:Nasdaq-100 Earnings Calendar
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:Vkn3E24ugngVqSX-Kq4PZ
+UID:StjzYI7SnB8KB4WRXAvCr
 SUMMARY:CRWD CrowdStrike earnings
-DTSTAMP:20261220T101822Z
+DTSTAMP:20261221T121016Z
 DTSTART;VALUE=DATE:20261123
 DESCRIPTION:🏢 CrowdStrike\n📊 Symbol: CRWD\n🏭 Industry: Software\n📅 Fiscal q
 	uarter: Oct/2026\n💵 EPS forecast: $0\n💰 Market cap: $213\,971\,665\,000\n\
@@ -25,9 +25,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:BOMc3paFZKz-Pe62paXJt
+UID:IhQtZN598PqB3xP8vh_ED
 SUMMARY:ADI Analog Devices earnings
-DTSTAMP:20261220T101822Z
+DTSTAMP:20261221T121016Z
 DTSTART;VALUE=DATE:20261124
 DESCRIPTION:🏢 Analog Devices\n📊 Symbol: ADI\n🏭 Industry: Semiconductors\n📅 
 	Fiscal quarter: Oct/2026\n💵 EPS forecast: $3.89\n💰 Market cap: $151\,644\,
@@ -44,9 +44,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:EVikKj6OXxi0vmNByKA7P
+UID:RyC6-UMSYZwvtA0RmXYzF
 SUMMARY:ADSK Autodesk earnings
-DTSTAMP:20261220T101822Z
+DTSTAMP:20261221T121016Z
 DTSTART;VALUE=DATE:20261124
 DESCRIPTION:🏢 Autodesk\n📊 Symbol: ADSK\n🏭 Industry: Software\n📅 Fiscal quar
 	ter: Oct/2026\n💵 EPS forecast: $2.27\n💰 Market cap: $53\,441\,298\,000\n\n
@@ -63,9 +63,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:8epzsPiy8M2_QzdtwQjDB
+UID:FzlRI7BIq7ubiKibFtn0L
 SUMMARY:WDAY Workday\, Inc. earnings
-DTSTAMP:20261220T101822Z
+DTSTAMP:20261221T121016Z
 DTSTART;VALUE=DATE:20261124
 DESCRIPTION:🏢 Workday\, Inc.\n📊 Symbol: WDAY\n🏭 Industry: Software\n📅 Fisca
 	l quarter: Oct/2026\n💵 EPS forecast: $1.28\n💰 Market cap: $43\,194\,429\,0
@@ -82,9 +82,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:zp5Xww0phEEOStevysK9p
+UID:Cpk4AR6alZ0o1akMhMcyF
 SUMMARY:MRVL Marvell Technology earnings
-DTSTAMP:20261220T101822Z
+DTSTAMP:20261221T121016Z
 DTSTART;VALUE=DATE:20261201
 DESCRIPTION:🏢 Marvell Technology\n📊 Symbol: MRVL\n🏭 Industry: Semiconductor
 	s\n📅 Fiscal quarter: Oct/2026\n💵 EPS forecast: $0.79\n💰 Market cap: $127\,
@@ -101,9 +101,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:VdiWhj6YyXg6KCt5grcaX
+UID:JpA6RZfhdUK5dXmG2Cx4_
 SUMMARY:CPRT Copart earnings
-DTSTAMP:20261220T101822Z
+DTSTAMP:20261221T121016Z
 DTSTART;VALUE=DATE:20261201
 DESCRIPTION:🏢 Copart\n📊 Symbol: CPRT\n🏭 Industry: Retail\n📅 Fiscal quarter:
 	 Oct/2026\n💵 EPS forecast: $0.40\n💰 Market cap: $29\,597\,777\,900\n\n📱 Op
@@ -120,9 +120,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:3FFw0CS4k_u2KVBx3zB58
+UID:ob92Wx7osxjDux97SGrnY
 SUMMARY:SNPS Synopsys earnings
-DTSTAMP:20261220T101822Z
+DTSTAMP:20261221T121016Z
 DTSTART;VALUE=DATE:20261208
 DESCRIPTION:🏢 Synopsys\n📊 Symbol: SNPS\n🏭 Industry: Software\n📅 Fiscal quar
 	ter: Oct/2026\n💵 EPS forecast: $3.09\n💰 Market cap: $80\,450\,978\,000\n\n
@@ -139,9 +139,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:3sreBoCbX2yGbWXycscul
+UID:69Wawi7ras5pqYbaTko0Q
 SUMMARY:AVGO Broadcom earnings
-DTSTAMP:20261220T101822Z
+DTSTAMP:20261221T121016Z
 DTSTART;VALUE=DATE:20261209
 DESCRIPTION:🏢 Broadcom\n📊 Symbol: AVGO\n🏭 Industry: Semiconductors\n📅 Fisca
 	l quarter: Oct/2026\n💵 EPS forecast: $3.45\n💰 Market cap: $1\,510\,233\,34
@@ -158,9 +158,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pNROwZDnzxhMYlUkvw5o6
+UID:PWZrfiE-YVcnzHcWTJNZ6
 SUMMARY:ADBE Adobe Inc. earnings
-DTSTAMP:20261220T101822Z
+DTSTAMP:20261221T121016Z
 DTSTART;VALUE=DATE:20261209
 DESCRIPTION:🏢 Adobe Inc.\n📊 Symbol: ADBE\n🏭 Industry: Software\n📅 Fiscal qu
 	arter: Nov/2026\n💵 EPS forecast: $5.11\n💰 Market cap: $80\,992\,518\,000\n
@@ -177,9 +177,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:1yIOb6k9brTJ9HbsgvyRa
+UID:qiEI_fIU7JxT8sjj_lJht
 SUMMARY:COST Costco earnings
-DTSTAMP:20261220T101822Z
+DTSTAMP:20261221T121016Z
 DTSTART;VALUE=DATE:20261210
 DESCRIPTION:🏢 Costco\n📊 Symbol: COST\n🏭 Industry: Department/Specialty Reta
 	il Stores\n📅 Fiscal quarter: Nov/2026\n💵 EPS forecast: $4.92\n💰 Market cap
@@ -196,9 +196,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:WQm2Ftx_x8nRf7PmqBWrW
+UID:d_Wkyz3aNsZ-5SOulKedI
 SUMMARY:MU Micron Technology earnings
-DTSTAMP:20261220T101822Z
+DTSTAMP:20261221T121016Z
 DTSTART;VALUE=DATE:20261217
 DESCRIPTION:🏢 Micron Technology\n📊 Symbol: MU\n🏭 Industry: Semiconductors\n
 	📅 Fiscal quarter: Nov/2026\n💵 EPS forecast: $38.23\n💰 Market cap: $973\,94
@@ -215,9 +215,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:21HO4cCwgzMqMkZ3auvf3
+UID:VJNGbMoivTsj_qCHXlKUU
 SUMMARY:CTAS Cintas earnings
-DTSTAMP:20261220T101822Z
+DTSTAMP:20261221T121016Z
 DTSTART;VALUE=DATE:20261217
 DESCRIPTION:🏢 Cintas\n📊 Symbol: CTAS\n🏭 Industry: Garments & Clothing\n📅 Fi
 	scal quarter: Nov/2026\n💵 EPS forecast: $1.36\n💰 Market cap: $89\,496\,756
@@ -234,9 +234,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:yCpCY5uhBMDMTq5rAM1Ms
+UID:QCc7_d0XapxKVc3vwqbGx
 SUMMARY:PAYX Paychex (Pre-market) earnings
-DTSTAMP:20261220T101822Z
+DTSTAMP:20261221T121016Z
 DTSTART;VALUE=DATE:20261222
 DESCRIPTION:🏢 Paychex\n📊 Symbol: PAYX\n🏭 Industry: Diversified Commercial S
 	ervices\n📅 Fiscal quarter: Nov/2026\n💵 EPS forecast: $1.29\n💰 Market cap: 
@@ -244,6 +244,44 @@ DESCRIPTION:🏢 Paychex\n📊 Symbol: PAYX\n🏭 Industry: Diversified Commerci
 	s://?symbol=PAYX\n🌐 Yahoo Finance: https://finance.yahoo.com/quote/PAYX\n\
 	n— — —\nEarnings calendar by Beavern · https://beavern.com\nMove your scat
 	tered records into one place and see the whole picture at a glance.
+STATUS:CONFIRMED
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Earnings reminder
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tJrNHOEoxDwnbfOa3bKOF
+SUMMARY:SPCX SpaceX earnings
+DTSTAMP:20261221T121016Z
+DTSTART;VALUE=DATE:20270119
+DESCRIPTION:🏢 SpaceX\n📊 Symbol: SPCX\n🏭 Industry: Telecommunications Servic
+	es\n📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $0.30\n💰 Market cap: $2\,0
+	69\,889\,940\,000\n\n📱 Open in Stocks app: stocks://?symbol=SPCX\n🌐 Yahoo 
+	Finance: https://finance.yahoo.com/quote/SPCX\n\n— — —\nEarnings calendar 
+	by Beavern · https://beavern.com\nMove your scattered records into one pla
+	ce and see the whole picture at a glance.
+STATUS:CONFIRMED
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Earnings reminder
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:KbOKVAEi-9BQsOrME1OUj
+SUMMARY:FAST Fastenal (Pre-market) earnings
+DTSTAMP:20261221T121016Z
+DTSTART;VALUE=DATE:20270119
+DESCRIPTION:🏢 Fastenal\n📊 Symbol: FAST\n🏭 Industry: Construction & Material
+	s\n📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $0.31\n💰 Market cap: $59\,4
+	76\,107\,000\n⏰ Reporting: Pre-market\n\n📱 Open in Stocks app: stocks://?s
+	ymbol=FAST\n🌐 Yahoo Finance: https://finance.yahoo.com/quote/FAST\n\n— — —
+	\nEarnings calendar by Beavern · https://beavern.com\nMove your scattered 
+	records into one place and see the whole picture at a glance.
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 BEGIN:VALARM
