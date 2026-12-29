@@ -6,9 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:Nasdaq-100 Earnings Calendar
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:qPiIQL9PcsYcFGWM1UWtg
+UID:061dvyU21hXnZ_vhg89RV
 SUMMARY:MRVL Marvell Technology earnings
-DTSTAMP:20261229T004252Z
+DTSTAMP:20261229T221839Z
 DTSTART;VALUE=DATE:20261201
 DESCRIPTION:🏢 Marvell Technology\n📊 Symbol: MRVL\n🏭 Industry: Semi
 	conductors\n📅 Fiscal quarter: Oct/2026\n💵 EPS forecast: $0.79\n💰 
@@ -25,9 +25,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:-4oBCpM_wKtiQ4tDVRWJY
+UID:OtY12u_Fogt3jAnaj6yRZ
 SUMMARY:CPRT Copart earnings
-DTSTAMP:20261229T004252Z
+DTSTAMP:20261229T221839Z
 DTSTART;VALUE=DATE:20261201
 DESCRIPTION:🏢 Copart\n📊 Symbol: CPRT\n🏭 Industry: Retail\n📅 Fis
 	cal quarter: Oct/2026\n💵 EPS forecast: $0.40\n💰 Market cap: $29\,597
@@ -44,9 +44,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gI5LAcBboj12JbhdMKwFP
+UID:23gcOm6uzaP5ljwx7jE-x
 SUMMARY:SNPS Synopsys earnings
-DTSTAMP:20261229T004252Z
+DTSTAMP:20261229T221839Z
 DTSTART;VALUE=DATE:20261208
 DESCRIPTION:🏢 Synopsys\n📊 Symbol: SNPS\n🏭 Industry: Software\n📅
 	 Fiscal quarter: Oct/2026\n💵 EPS forecast: $3.09\n💰 Market cap: $80\
@@ -63,9 +63,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:K1v40NpF-_ErC-okG2O6G
+UID:v7pxVG7u6WWZxvJ1u9HVK
 SUMMARY:AVGO Broadcom earnings
-DTSTAMP:20261229T004252Z
+DTSTAMP:20261229T221839Z
 DTSTART;VALUE=DATE:20261209
 DESCRIPTION:🏢 Broadcom\n📊 Symbol: AVGO\n🏭 Industry: Semiconductors
 	\n📅 Fiscal quarter: Oct/2026\n💵 EPS forecast: $3.45\n💰 Market cap
@@ -82,9 +82,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:7wgYtnuiivrQaQCn9BaIY
+UID:8Mi1eYAIJNRcRfoL9IVZL
 SUMMARY:ADBE Adobe Inc. earnings
-DTSTAMP:20261229T004252Z
+DTSTAMP:20261229T221839Z
 DTSTART;VALUE=DATE:20261209
 DESCRIPTION:🏢 Adobe Inc.\n📊 Symbol: ADBE\n🏭 Industry: Software\n
 	📅 Fiscal quarter: Nov/2026\n💵 EPS forecast: $5.11\n💰 Market cap: 
@@ -101,9 +101,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smKceLS9XOZVLfTzrEgGq
+UID:tjT839S1Fl00AlynmTVoL
 SUMMARY:COST Costco earnings
-DTSTAMP:20261229T004252Z
+DTSTAMP:20261229T221839Z
 DTSTART;VALUE=DATE:20261210
 DESCRIPTION:🏢 Costco\n📊 Symbol: COST\n🏭 Industry: Department/Speci
 	alty Retail Stores\n📅 Fiscal quarter: Nov/2026\n💵 EPS forecast: $4.9
@@ -121,9 +121,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:DQ8u4w2qRD2GojlTlpJ4G
+UID:LDQTJL9ctQ9NHbiOz9T0I
 SUMMARY:MU Micron Technology earnings
-DTSTAMP:20261229T004252Z
+DTSTAMP:20261229T221839Z
 DTSTART;VALUE=DATE:20261217
 DESCRIPTION:🏢 Micron Technology\n📊 Symbol: MU\n🏭 Industry: Semicon
 	ductors\n📅 Fiscal quarter: Nov/2026\n💵 EPS forecast: $38.23\n💰 Ma
@@ -140,9 +140,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:mEgCnrUlFudzpykagQTND
+UID:wAXGDgdhVYEsiRiOmbYTx
 SUMMARY:CTAS Cintas earnings
-DTSTAMP:20261229T004252Z
+DTSTAMP:20261229T221839Z
 DTSTART;VALUE=DATE:20261217
 DESCRIPTION:🏢 Cintas\n📊 Symbol: CTAS\n🏭 Industry: Garments & Cloth
 	ing\n📅 Fiscal quarter: Nov/2026\n💵 EPS forecast: $1.36\n💰 Market 
@@ -159,9 +159,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:385j03uMm7b7g62e1NxjM
+UID:x4mpWM9zE04syJE9O0Mgd
 SUMMARY:PAYX Paychex earnings
-DTSTAMP:20261229T004252Z
+DTSTAMP:20261229T221839Z
 DTSTART;VALUE=DATE:20261222
 DESCRIPTION:🏢 Paychex\n📊 Symbol: PAYX\n🏭 Industry: Diversified Com
 	mercial Services\n📅 Fiscal quarter: Nov/2026\n💵 EPS forecast: $1.29\
@@ -178,13 +178,13 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:6UW8spmj8txNH_hpSHXIq
+UID:sP-So8rwZJAJPK51aLwRE
 SUMMARY:SPCX SpaceX earnings
-DTSTAMP:20261229T004252Z
+DTSTAMP:20261229T221839Z
 DTSTART;VALUE=DATE:20270119
 DESCRIPTION:🏢 SpaceX\n📊 Symbol: SPCX\n🏭 Industry: Telecommunicatio
 	ns Services\n📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $0.30\n💰
-	 Market cap: $2\,107\,102\,070\,000\n\n📱 Open in Stocks app: stocks://?
+	 Market cap: $2\,097\,866\,870\,000\n\n📱 Open in Stocks app: stocks://?
 	symbol=SPCX\n🌐 Yahoo Finance: https://finance.yahoo.com/quote/SPCX\n\n
 	— — —\nEarnings calendar by Beavern · https://beavern.com\nMove you
 	r scattered records into one place and see the whole picture at a glance.
@@ -197,13 +197,13 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sP_jQEpf1Je9eTtXhqnYE
+UID:m2fGqfbdThkBSx2AgGMEO
 SUMMARY:FAST Fastenal (Pre-market) earnings
-DTSTAMP:20261229T004252Z
+DTSTAMP:20261229T221839Z
 DTSTART;VALUE=DATE:20270119
 DESCRIPTION:🏢 Fastenal\n📊 Symbol: FAST\n🏭 Industry: Construction &
 	 Materials\n📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $0.31\n💰 
-	Market cap: $60\,153\,016\,000\n⏰ Reporting: Pre-market\n\n📱 Open in 
+	Market cap: $60\,256\,272\,000\n⏰ Reporting: Pre-market\n\n📱 Open in 
 	Stocks app: stocks://?symbol=FAST\n🌐 Yahoo Finance: https://finance.yah
 	oo.com/quote/FAST\n\n— — —\nEarnings calendar by Beavern · https://
 	beavern.com\nMove your scattered records into one place and see the whole 
@@ -217,13 +217,13 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:lypWfvbsu2VpOjdaAZWmz
+UID:frkbR1KDzeV_-gKKiJpU6
 SUMMARY:NFLX Netflix\, Inc. (After-hours) earnings
-DTSTAMP:20261229T004252Z
+DTSTAMP:20261229T221839Z
 DTSTART;VALUE=DATE:20270121
 DESCRIPTION:🏢 Netflix\, Inc.\n📊 Symbol: NFLX\n🏭 Industry: Consumer
 	 Electronics\n📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $0.67\n
-	💰 Market cap: $269\,333\,922\,000\n⏰ Reporting: After-hours\n\n📱 O
+	💰 Market cap: $265\,268\,658\,000\n⏰ Reporting: After-hours\n\n📱 O
 	pen in Stocks app: stocks://?symbol=NFLX\n🌐 Yahoo Finance: https://fina
 	nce.yahoo.com/quote/NFLX\n\n— — —\nEarnings calendar by Beavern · h
 	ttps://beavern.com\nMove your scattered records into one place and see the
@@ -237,13 +237,13 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:vqIPIN7qnV0PsoPtGQA3N
+UID:yhg9r_XtH3Yj7-Xn6zQqo
 SUMMARY:BKR Baker Hughes earnings
-DTSTAMP:20261229T004252Z
+DTSTAMP:20261229T221839Z
 DTSTART;VALUE=DATE:20270125
 DESCRIPTION:🏢 Baker Hughes\n📊 Symbol: BKR\n🏭 Industry: Oil Equipme
 	nt & Services\n📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $0.66\n
-	💰 Market cap: $48\,482\,091\,000\n\n📱 Open in Stocks app: stocks://?
+	💰 Market cap: $48\,352\,989\,000\n\n📱 Open in Stocks app: stocks://?
 	symbol=BKR\n🌐 Yahoo Finance: https://finance.yahoo.com/quote/BKR\n\n—
 	 — —\nEarnings calendar by Beavern · https://beavern.com\nMove your s
 	cattered records into one place and see the whole picture at a glance.
@@ -256,13 +256,13 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ck1_UTlmdz3dfdpV4jXy3
+UID:x-E06nVIqHlgzX2qBOLsH
 SUMMARY:TXN Texas Instruments earnings
-DTSTAMP:20261229T004252Z
+DTSTAMP:20261229T221839Z
 DTSTART;VALUE=DATE:20270126
 DESCRIPTION:🏢 Texas Instruments\n📊 Symbol: TXN\n🏭 Industry: Semico
 	nductors\n📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $2.61\n💰 Ma
-	rket cap: $268\,365\,201\,000\n\n📱 Open in Stocks app: stocks://?symbol
+	rket cap: $269\,735\,854\,000\n\n📱 Open in Stocks app: stocks://?symbol
 	=TXN\n🌐 Yahoo Finance: https://finance.yahoo.com/quote/TXN\n\n— — 
 	—\nEarnings calendar by Beavern · https://beavern.com\nMove your scatte
 	red records into one place and see the whole picture at a glance.
@@ -275,13 +275,13 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:b32x6mtqWRXL7tqqHzR-k
+UID:2koOn26aXgb_Of3YfzL4L
 SUMMARY:STX Seagate Technology earnings
-DTSTAMP:20261229T004252Z
+DTSTAMP:20261229T221839Z
 DTSTART;VALUE=DATE:20270126
 DESCRIPTION:🏢 Seagate Technology\n📊 Symbol: STX\n🏭 Industry: Elect
 	ronic Components\n📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $8.98\
-	n💰 Market cap: $137\,973\,121\,000\n\n📱 Open in Stocks app: stocks:/
+	n💰 Market cap: $139\,231\,101\,000\n\n📱 Open in Stocks app: stocks:/
 	/?symbol=STX\n🌐 Yahoo Finance: https://finance.yahoo.com/quote/STX\n\n
 	— — —\nEarnings calendar by Beavern · https://beavern.com\nMove you
 	r scattered records into one place and see the whole picture at a glance.
@@ -294,13 +294,13 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:RLDmLFN61MhOBR9tsFPSv
+UID:zhbwnCk_5PxhI4H1QfdMv
 SUMMARY:KMB Kimberly-Clark earnings
-DTSTAMP:20261229T004252Z
+DTSTAMP:20261229T221839Z
 DTSTART;VALUE=DATE:20270126
 DESCRIPTION:🏢 Kimberly-Clark\n📊 Symbol: KMB\n🏭 Industry: Personal 
 	Products\n📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $1.66\n💰 Ma
-	rket cap: $63\,423\,345\,000\n\n📱 Open in Stocks app: stocks://?symbol=
+	rket cap: $63\,141\,052\,000\n\n📱 Open in Stocks app: stocks://?symbol=
 	KMB\n🌐 Yahoo Finance: https://finance.yahoo.com/quote/KMB\n\n— — 
 	—\nEarnings calendar by Beavern · https://beavern.com\nMove your scatte
 	red records into one place and see the whole picture at a glance.
@@ -313,13 +313,13 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:IjD5hz2gIWUXGTTpod4n0
+UID:ydcy6eOp0q1lH0AY-PZ8h
 SUMMARY:PCAR Paccar earnings
-DTSTAMP:20261229T004252Z
+DTSTAMP:20261229T221839Z
 DTSTART;VALUE=DATE:20270126
 DESCRIPTION:🏢 Paccar\n📊 Symbol: PCAR\n🏭 Industry: Motor Vehicles\n
 	📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $1.70\n💰 Market cap: 
-	$56\,615\,117\,000\n\n📱 Open in Stocks app: stocks://?symbol=PCAR\n🌐
+	$56\,578\,261\,000\n\n📱 Open in Stocks app: stocks://?symbol=PCAR\n🌐
 	 Yahoo Finance: https://finance.yahoo.com/quote/PCAR\n\n— — —\nEarni
 	ngs calendar by Beavern · https://beavern.com\nMove your scattered record
 	s into one place and see the whole picture at a glance.
@@ -332,13 +332,13 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:l7rf2bni-CqSVBCTJjJ4T
+UID:_kcaIPmQiUXmaVElTjBkV
 SUMMARY:ROP Roper Technologies earnings
-DTSTAMP:20261229T004252Z
+DTSTAMP:20261229T221839Z
 DTSTART;VALUE=DATE:20270126
 DESCRIPTION:🏢 Roper Technologies\n📊 Symbol: ROP\n🏭 Industry: Softw
 	are\n📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $5.98\n💰 Market 
-	cap: $44\,777\,341\,000\n\n📱 Open in Stocks app: stocks://?symbol=ROP\n
+	cap: $45\,036\,814\,000\n\n📱 Open in Stocks app: stocks://?symbol=ROP\n
 	🌐 Yahoo Finance: https://finance.yahoo.com/quote/ROP\n\n— — —\nEa
 	rnings calendar by Beavern · https://beavern.com\nMove your scattered rec
 	ords into one place and see the whole picture at a glance.
@@ -351,13 +351,13 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:1ZEa6VG5S81Or9Z-JFb0y
+UID:h0nD-kuloIN5dvwRdYKAr
 SUMMARY:MSFT Microsoft earnings
-DTSTAMP:20261229T004252Z
+DTSTAMP:20261229T221839Z
 DTSTART;VALUE=DATE:20270127
 DESCRIPTION:🏢 Microsoft\n📊 Symbol: MSFT\n🏭 Industry: Software\n
 	📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $4.86\n💰 Market cap: 
-	$3\,465\,285\,210\,000\n\n📱 Open in Stocks app: stocks://?symbol=MSFT\n
+	$3\,443\,749\,290\,000\n\n📱 Open in Stocks app: stocks://?symbol=MSFT\n
 	🌐 Yahoo Finance: https://finance.yahoo.com/quote/MSFT\n\n— — —\nE
 	arnings calendar by Beavern · https://beavern.com\nMove your scattered re
 	cords into one place and see the whole picture at a glance.
@@ -370,13 +370,13 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:oIocnpRlIWUmIBi-zggts
+UID:3qfVgIJnDT6DRXpKNs3IF
 SUMMARY:META Meta Platforms earnings
-DTSTAMP:20261229T004252Z
+DTSTAMP:20261229T221839Z
 DTSTART;VALUE=DATE:20270127
 DESCRIPTION:🏢 Meta Platforms\n📊 Symbol: META\n🏭 Industry: Software
 	\n📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $8.12\n💰 Market cap
-	: $1\,883\,668\,610\,000\n\n📱 Open in Stocks app: stocks://?symbol=META
+	: $1\,863\,781\,060\,000\n\n📱 Open in Stocks app: stocks://?symbol=META
 	\n🌐 Yahoo Finance: https://finance.yahoo.com/quote/META\n\n— — —\
 	nEarnings calendar by Beavern · https://beavern.com\nMove your scattered 
 	records into one place and see the whole picture at a glance.
@@ -389,13 +389,13 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:5AYbpufynLJRh_QPfFUIK
+UID:9qA9c0p0WtqI_cxvi2RxN
 SUMMARY:TSLA Tesla\, Inc. earnings
-DTSTAMP:20261229T004252Z
+DTSTAMP:20261229T221839Z
 DTSTART;VALUE=DATE:20270127
 DESCRIPTION:🏢 Tesla\, Inc.\n📊 Symbol: TSLA\n🏭 Industry: Automobile
 	s\n📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $0.25\n💰 Market ca
-	p: $1\,555\,489\,360\,000\n\n📱 Open in Stocks app: stocks://?symbol=TSL
+	p: $1\,525\,092\,580\,000\n\n📱 Open in Stocks app: stocks://?symbol=TSL
 	A\n🌐 Yahoo Finance: https://finance.yahoo.com/quote/TSLA\n\n— — —
 	\nEarnings calendar by Beavern · https://beavern.com\nMove your scattered
 	 records into one place and see the whole picture at a glance.
@@ -408,13 +408,13 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:tWTnjKZ8Wz9AJnQOk-eu1
+UID:0RCb3tuSOk8GsRVHpYJU-
 SUMMARY:ASML ASML Holding (Pre-market) earnings
-DTSTAMP:20261229T004252Z
+DTSTAMP:20261229T221839Z
 DTSTART;VALUE=DATE:20270127
 DESCRIPTION:🏢 ASML Holding\n📊 Symbol: ASML\n🏭 Industry: Industrial
 	 Machinery\n📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $16.98\n💰
-	 Market cap: $518\,209\,470\,000\n⏰ Reporting: Pre-market\n\n📱 Open i
+	 Market cap: $540\,397\,961\,000\n⏰ Reporting: Pre-market\n\n📱 Open i
 	n Stocks app: stocks://?symbol=ASML\n🌐 Yahoo Finance: https://finance.y
 	ahoo.com/quote/ASML\n\n— — —\nEarnings calendar by Beavern · https:
 	//beavern.com\nMove your scattered records into one place and see the whol
@@ -428,13 +428,13 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:no1HA-RjNEam4xoK8M5Xc
+UID:5hUX4ncajtWEgsS40YX_4
 SUMMARY:LRCX Lam Research earnings
-DTSTAMP:20261229T004252Z
+DTSTAMP:20261229T221839Z
 DTSTART;VALUE=DATE:20270127
 DESCRIPTION:🏢 Lam Research\n📊 Symbol: LRCX\n🏭 Industry: Industrial
 	 Machinery\n📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $2.34\n💰 
-	Market cap: $223\,664\,062\,000\n\n📱 Open in Stocks app: stocks://?symb
+	Market cap: $232\,258\,372\,000\n\n📱 Open in Stocks app: stocks://?symb
 	ol=LRCX\n🌐 Yahoo Finance: https://finance.yahoo.com/quote/LRCX\n\n— 
 	— —\nEarnings calendar by Beavern · https://beavern.com\nMove your sc
 	attered records into one place and see the whole picture at a glance.
@@ -447,13 +447,13 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:-R5fBnFLngD9RemS035U7
+UID:Oas9wlHtaCvfOpLbA0HEN
 SUMMARY:ADP Automatic Data Processing (Pre-market) earnings
-DTSTAMP:20261229T004252Z
+DTSTAMP:20261229T221839Z
 DTSTART;VALUE=DATE:20270127
 DESCRIPTION:🏢 Automatic Data Processing\n📊 Symbol: ADP\n🏭 Industry
 	: Diversified Commercial Services\n📅 Fiscal quarter: Dec/2026\n💵 EPS
-	 forecast: $2.91\n💰 Market cap: $125\,371\,646\,000\n⏰ Reporting: Pre
+	 forecast: $2.91\n💰 Market cap: $126\,026\,949\,000\n⏰ Reporting: Pre
 	-market\n\n📱 Open in Stocks app: stocks://?symbol=ADP\n🌐 Yahoo Finan
 	ce: https://finance.yahoo.com/quote/ADP\n\n— — —\nEarnings calendar 
 	by Beavern · https://beavern.com\nMove your scattered records into one pl
@@ -467,13 +467,13 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:3ThqomSp8m1c2W9y_z8e7
+UID:4zMGQ1obP8MnSThaToGGH
 SUMMARY:SBUX Starbucks earnings
-DTSTAMP:20261229T004252Z
+DTSTAMP:20261229T221839Z
 DTSTART;VALUE=DATE:20270127
 DESCRIPTION:🏢 Starbucks\n📊 Symbol: SBUX\n🏭 Industry: Restaurants\n
 	📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $0.75\n💰 Market cap: 
-	$121\,603\,064\,000\n\n📱 Open in Stocks app: stocks://?symbol=SBUX\n
+	$123\,005\,387\,000\n\n📱 Open in Stocks app: stocks://?symbol=SBUX\n
 	🌐 Yahoo Finance: https://finance.yahoo.com/quote/SBUX\n\n— — —\nE
 	arnings calendar by Beavern · https://beavern.com\nMove your scattered re
 	cords into one place and see the whole picture at a glance.
@@ -486,13 +486,13 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:0k9IVuhs2rIthy3hOwhCm
+UID:XuklkxicHKImmorpx8Nl5
 SUMMARY:GM General Motors (Pre-market) earnings
-DTSTAMP:20261229T004252Z
+DTSTAMP:20261229T221839Z
 DTSTART;VALUE=DATE:20270127
 DESCRIPTION:🏢 General Motors\n📊 Symbol: GM\n🏭 Industry: Automobile
 	s\n📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $2.48\n💰 Market ca
-	p: $77\,328\,179\,000\n⏰ Reporting: Pre-market\n\n📱 Open in Stocks ap
+	p: $76\,619\,596\,000\n⏰ Reporting: Pre-market\n\n📱 Open in Stocks ap
 	p: stocks://?symbol=GM\n🌐 Yahoo Finance: https://finance.yahoo.com/quot
 	e/GM\n\n— — —\nEarnings calendar by Beavern · https://beavern.com\n
 	Move your scattered records into one place and see the whole picture at a 
@@ -506,13 +506,13 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:uUWBvFJ2QI4pJKCjRoVm5
+UID:iCfwk8sVzjeuUBTyxbIB0
 SUMMARY:HONA Honeywell Aerospace earnings
-DTSTAMP:20261229T004252Z
+DTSTAMP:20261229T221839Z
 DTSTART;VALUE=DATE:20270127
 DESCRIPTION:🏢 Honeywell Aerospace\n📊 Symbol: HONA\n🏭 Industry: Aer
 	ospace\n📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $2.12\n💰 Mark
-	et cap: $55\,163\,539\,000\n\n📱 Open in Stocks app: stocks://?symbol=HO
+	et cap: $55\,261\,819\,000\n\n📱 Open in Stocks app: stocks://?symbol=HO
 	NA\n🌐 Yahoo Finance: https://finance.yahoo.com/quote/HONA\n\n— — 
 	—\nEarnings calendar by Beavern · https://beavern.com\nMove your scatte
 	red records into one place and see the whole picture at a glance.
