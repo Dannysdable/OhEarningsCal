@@ -6,9 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:Nasdaq-100 Earnings Calendar
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:rtm0nxJkpm4Ib1FNIGB4o
+UID:ENRNqxUuzQ4yaetkyvcMD
 SUMMARY:SNPS Synopsys earnings
-DTSTAMP:20270101T130300Z
+DTSTAMP:20270101T222340Z
 DTSTART;VALUE=DATE:20261208
 DESCRIPTION:🏢 Synopsys\n📊 Symbol: SNPS\n🏭 Industry: Software\n📅
 	 Fiscal quarter: Oct/2026\n💵 EPS forecast: $3.09\n💰 Market cap: $80\
@@ -25,9 +25,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:iRZHF_ae_DVG1Cg7kAMM0
+UID:GqaYUmZcLv59OhxKbdOyo
 SUMMARY:AVGO Broadcom earnings
-DTSTAMP:20270101T130300Z
+DTSTAMP:20270101T222340Z
 DTSTART;VALUE=DATE:20261209
 DESCRIPTION:🏢 Broadcom\n📊 Symbol: AVGO\n🏭 Industry: Semiconductors
 	\n📅 Fiscal quarter: Oct/2026\n💵 EPS forecast: $3.45\n💰 Market cap
@@ -44,9 +44,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:nf7dAVYT5Qw_6z0_70_Po
+UID:ca0tSRWokQyPXbbsd7VID
 SUMMARY:ADBE Adobe Inc. earnings
-DTSTAMP:20270101T130300Z
+DTSTAMP:20270101T222340Z
 DTSTART;VALUE=DATE:20261209
 DESCRIPTION:🏢 Adobe Inc.\n📊 Symbol: ADBE\n🏭 Industry: Software\n
 	📅 Fiscal quarter: Nov/2026\n💵 EPS forecast: $5.11\n💰 Market cap: 
@@ -63,9 +63,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:HgqcXV290tQy-1rrc0kiz
+UID:wsmfiGbTwdm_RaNkZTmhH
 SUMMARY:COST Costco earnings
-DTSTAMP:20270101T130300Z
+DTSTAMP:20270101T222340Z
 DTSTART;VALUE=DATE:20261210
 DESCRIPTION:🏢 Costco\n📊 Symbol: COST\n🏭 Industry: Department/Speci
 	alty Retail Stores\n📅 Fiscal quarter: Nov/2026\n💵 EPS forecast: $4.9
@@ -83,9 +83,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:tEsxj4wcGSfhxXO3wgHJE
+UID:gOsFxIgp7vKxRnI5e3G-w
 SUMMARY:MU Micron Technology earnings
-DTSTAMP:20270101T130300Z
+DTSTAMP:20270101T222340Z
 DTSTART;VALUE=DATE:20261217
 DESCRIPTION:🏢 Micron Technology\n📊 Symbol: MU\n🏭 Industry: Semicon
 	ductors\n📅 Fiscal quarter: Nov/2026\n💵 EPS forecast: $38.23\n💰 Ma
@@ -102,9 +102,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfTAuewTe2JvqQJmROS9R
+UID:Iavj2W9gUR9bQaiIdDGcd
 SUMMARY:CTAS Cintas earnings
-DTSTAMP:20270101T130300Z
+DTSTAMP:20270101T222340Z
 DTSTART;VALUE=DATE:20261217
 DESCRIPTION:🏢 Cintas\n📊 Symbol: CTAS\n🏭 Industry: Garments & Cloth
 	ing\n📅 Fiscal quarter: Nov/2026\n💵 EPS forecast: $1.36\n💰 Market 
@@ -121,9 +121,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:L1fG-qJ1bt_YcoaiuJngU
+UID:VJjLLGD-bFNOtoaBKOBuG
 SUMMARY:PAYX Paychex earnings
-DTSTAMP:20270101T130300Z
+DTSTAMP:20270101T222340Z
 DTSTART;VALUE=DATE:20261222
 DESCRIPTION:🏢 Paychex\n📊 Symbol: PAYX\n🏭 Industry: Diversified Com
 	mercial Services\n📅 Fiscal quarter: Nov/2026\n💵 EPS forecast: $1.29\
@@ -140,9 +140,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:29IND2A3yPTu5-CwfiRuX
+UID:j0tX5y5g1H26auzeWp7EA
 SUMMARY:SPCX SpaceX earnings
-DTSTAMP:20270101T130300Z
+DTSTAMP:20270101T222340Z
 DTSTART;VALUE=DATE:20270119
 DESCRIPTION:🏢 SpaceX\n📊 Symbol: SPCX\n🏭 Industry: Telecommunicatio
 	ns Services\n📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $0.30\n💰
@@ -159,9 +159,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:tVPRMZA5RLU9WKdwDlxPC
+UID:iSrnB1dOlL11Jbj32WoV-
 SUMMARY:FAST Fastenal (Pre-market) earnings
-DTSTAMP:20270101T130300Z
+DTSTAMP:20270101T222340Z
 DTSTART;VALUE=DATE:20270119
 DESCRIPTION:🏢 Fastenal\n📊 Symbol: FAST\n🏭 Industry: Construction &
 	 Materials\n📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $0.31\n💰 
@@ -179,9 +179,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:qyRjH3qJ0HhmN3Mysm4gW
+UID:XKLwzgjAVtX1I3DFG3TR3
 SUMMARY:NFLX Netflix\, Inc. (After-hours) earnings
-DTSTAMP:20270101T130300Z
+DTSTAMP:20270101T222340Z
 DTSTART;VALUE=DATE:20270121
 DESCRIPTION:🏢 Netflix\, Inc.\n📊 Symbol: NFLX\n🏭 Industry: Consumer
 	 Electronics\n📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $0.67\n
@@ -199,9 +199,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:OBYlTM5cxTuGKHpG-RHxZ
+UID:5ZhTDVHP0CqKbI9_fXaHw
 SUMMARY:TXN Texas Instruments earnings
-DTSTAMP:20270101T130300Z
+DTSTAMP:20270101T222340Z
 DTSTART;VALUE=DATE:20270126
 DESCRIPTION:🏢 Texas Instruments\n📊 Symbol: TXN\n🏭 Industry: Semico
 	nductors\n📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $2.61\n💰 Ma
@@ -218,9 +218,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:LYDvtO_e0PRQzb9OL2a1A
+UID:YrBDG_SfoEb-Mlg4IksgI
 SUMMARY:STX Seagate Technology earnings
-DTSTAMP:20270101T130300Z
+DTSTAMP:20270101T222340Z
 DTSTART;VALUE=DATE:20270126
 DESCRIPTION:🏢 Seagate Technology\n📊 Symbol: STX\n🏭 Industry: Elect
 	ronic Components\n📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $8.98\
@@ -237,9 +237,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:rbLpEXs0-SS5yNd9-MkQ-
+UID:JxBNbzaEujbTHx7_yhRz9
 SUMMARY:KMB Kimberly-Clark earnings
-DTSTAMP:20270101T130300Z
+DTSTAMP:20270101T222340Z
 DTSTART;VALUE=DATE:20270126
 DESCRIPTION:🏢 Kimberly-Clark\n📊 Symbol: KMB\n🏭 Industry: Personal 
 	Products\n📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $1.66\n💰 Ma
@@ -256,9 +256,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:05OhqQRfWyvGBKqcMSkWx
+UID:HTzdBl283xGyhg4p4uAIK
 SUMMARY:PCAR Paccar earnings
-DTSTAMP:20270101T130300Z
+DTSTAMP:20270101T222340Z
 DTSTART;VALUE=DATE:20270126
 DESCRIPTION:🏢 Paccar\n📊 Symbol: PCAR\n🏭 Industry: Motor Vehicles\n
 	📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $1.70\n💰 Market cap: 
@@ -275,9 +275,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:akwNov23-NXzvqKWEBMlR
+UID:TQKy4r1HDjHnPIucxICa-
 SUMMARY:ROP Roper Technologies earnings
-DTSTAMP:20270101T130300Z
+DTSTAMP:20270101T222340Z
 DTSTART;VALUE=DATE:20270126
 DESCRIPTION:🏢 Roper Technologies\n📊 Symbol: ROP\n🏭 Industry: Softw
 	are\n📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $5.98\n💰 Market 
@@ -294,9 +294,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:k_4zVPsdzuzBesMzLUjyv
+UID:KJjq9hHiMn3HGnv2f7oJk
 SUMMARY:MSFT Microsoft earnings
-DTSTAMP:20270101T130300Z
+DTSTAMP:20270101T222340Z
 DTSTART;VALUE=DATE:20270127
 DESCRIPTION:🏢 Microsoft\n📊 Symbol: MSFT\n🏭 Industry: Software\n
 	📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $4.86\n💰 Market cap: 
@@ -313,9 +313,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:XzT-bOrShyYCQUCWGFecj
+UID:U1p1fLZDTC70iwyieN33I
 SUMMARY:META Meta Platforms earnings
-DTSTAMP:20270101T130300Z
+DTSTAMP:20270101T222340Z
 DTSTART;VALUE=DATE:20270127
 DESCRIPTION:🏢 Meta Platforms\n📊 Symbol: META\n🏭 Industry: Software
 	\n📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $8.12\n💰 Market cap
@@ -332,9 +332,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pwJzhqVbtbgKN80xYbbRu
+UID:yCbNmFl0EmIVeULXFff6F
 SUMMARY:TSLA Tesla\, Inc. earnings
-DTSTAMP:20270101T130300Z
+DTSTAMP:20270101T222340Z
 DTSTART;VALUE=DATE:20270127
 DESCRIPTION:🏢 Tesla\, Inc.\n📊 Symbol: TSLA\n🏭 Industry: Automobile
 	s\n📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $0.25\n💰 Market ca
@@ -351,9 +351,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:rZSpJQ0bZn3TFFoq64rwT
+UID:nyfqYxn7oKeeWtbd6HtG5
 SUMMARY:ASML ASML Holding (Pre-market) earnings
-DTSTAMP:20270101T130300Z
+DTSTAMP:20270101T222340Z
 DTSTART;VALUE=DATE:20270127
 DESCRIPTION:🏢 ASML Holding\n📊 Symbol: ASML\n🏭 Industry: Industrial
 	 Machinery\n📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $16.98\n💰
@@ -371,9 +371,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:Br1VFVpV73QcQr7nUcNPh
+UID:XmQaTIh1cNpgicc0n1zQK
 SUMMARY:LRCX Lam Research earnings
-DTSTAMP:20270101T130300Z
+DTSTAMP:20270101T222340Z
 DTSTART;VALUE=DATE:20270127
 DESCRIPTION:🏢 Lam Research\n📊 Symbol: LRCX\n🏭 Industry: Industrial
 	 Machinery\n📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $2.34\n💰 
@@ -390,9 +390,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:S5DeQm2HY-YdSKjPTVTHd
+UID:kUp7k_ipdYBSAGiZvGOzR
 SUMMARY:ADP Automatic Data Processing (Pre-market) earnings
-DTSTAMP:20270101T130300Z
+DTSTAMP:20270101T222340Z
 DTSTART;VALUE=DATE:20270127
 DESCRIPTION:🏢 Automatic Data Processing\n📊 Symbol: ADP\n🏭 Industry
 	: Diversified Commercial Services\n📅 Fiscal quarter: Dec/2026\n💵 EPS
@@ -410,9 +410,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:LIwtmGbQA8u9_AdGKXoEq
+UID:cbvqJRbHhNIviFgdI7BS3
 SUMMARY:SBUX Starbucks earnings
-DTSTAMP:20270101T130300Z
+DTSTAMP:20270101T222340Z
 DTSTART;VALUE=DATE:20270127
 DESCRIPTION:🏢 Starbucks\n📊 Symbol: SBUX\n🏭 Industry: Restaurants\n
 	📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $0.75\n💰 Market cap: 
@@ -429,9 +429,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:_seQlWpnlLAkwDDCo62y_
+UID:ndwJu6fuoprVbnR9NRsyu
 SUMMARY:GM General Motors (Pre-market) earnings
-DTSTAMP:20270101T130300Z
+DTSTAMP:20270101T222340Z
 DTSTART;VALUE=DATE:20270127
 DESCRIPTION:🏢 General Motors\n📊 Symbol: GM\n🏭 Industry: Automobile
 	s\n📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $2.48\n💰 Market ca
@@ -449,9 +449,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dLuFvsBz89mihh5QAGOUP
+UID:uWMmS_ZwW6Fvte0sE4vZA
 SUMMARY:HONA Honeywell Aerospace earnings
-DTSTAMP:20270101T130300Z
+DTSTAMP:20270101T222340Z
 DTSTART;VALUE=DATE:20270127
 DESCRIPTION:🏢 Honeywell Aerospace\n📊 Symbol: HONA\n🏭 Industry: Aer
 	ospace\n📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $2.12\n💰 Mark
@@ -468,9 +468,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:9zRh9cR5dgOkiQaR8xhUD
+UID:91I_evDg1smpFetT-wRjI
 SUMMARY:BKR Baker Hughes (After-hours) earnings
-DTSTAMP:20270101T130300Z
+DTSTAMP:20270101T222340Z
 DTSTART;VALUE=DATE:20270127
 DESCRIPTION:🏢 Baker Hughes\n📊 Symbol: BKR\n🏭 Industry: Oil Equipme
 	nt & Services\n📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $0.66\n
@@ -488,9 +488,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:Nhxl2OFk-8yLnl8KsPZdi
+UID:IGuPiLelXIeONymRQQGKk
 SUMMARY:INTC Intel earnings
-DTSTAMP:20270101T130300Z
+DTSTAMP:20270101T222340Z
 DTSTART;VALUE=DATE:20270128
 DESCRIPTION:🏢 Intel\n📊 Symbol: INTC\n🏭 Industry: Semiconductors\n
 	📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $0.15\n💰 Market cap: 
@@ -507,9 +507,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:us37_om9aDjkBDUDM9Qsa
+UID:MdUajwqnoX6MUp6KvyRBS
 SUMMARY:TMUS T-Mobile US (After-hours) earnings
-DTSTAMP:20270101T130300Z
+DTSTAMP:20270101T222340Z
 DTSTART;VALUE=DATE:20270128
 DESCRIPTION:🏢 T-Mobile US\n📊 Symbol: TMUS\n🏭 Industry: Telecommuni
 	cations Services\n📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $2.71\
@@ -527,9 +527,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jen0nqrYXyPZpEdMS8-FU
+UID:_JXl9U9h-Fz3wIFqZI5iA
 SUMMARY:ISRG Intuitive Surgical earnings
-DTSTAMP:20270101T130300Z
+DTSTAMP:20270101T222340Z
 DTSTART;VALUE=DATE:20270128
 DESCRIPTION:🏢 Intuitive Surgical\n📊 Symbol: ISRG\n🏭 Industry: Indu
 	strial Specialties\n📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $2.4
@@ -547,9 +547,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:oX2JQFEb9lMRfLrfcWgVg
+UID:DJWr2li0IWrx7ixam1hil
 SUMMARY:CMCSA Comcast (Pre-market) earnings
-DTSTAMP:20270101T130300Z
+DTSTAMP:20270101T222340Z
 DTSTART;VALUE=DATE:20270128
 DESCRIPTION:🏢 Comcast\n📊 Symbol: CMCSA\n🏭 Industry: Cable & Other 
 	Pay Television Services\n📅 Fiscal quarter: Dec/2026\n💵 EPS forecast:
@@ -567,9 +567,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:mwCw66J3Dujby74xc7d0O
+UID:-cl7kVR3D1pF14NaYhrsA
 SUMMARY:CSX CSX Corporation (After-hours) earnings
-DTSTAMP:20270101T130300Z
+DTSTAMP:20270101T222340Z
 DTSTART;VALUE=DATE:20270128
 DESCRIPTION:🏢 CSX Corporation\n📊 Symbol: CSX\n🏭 Industry: Railroad
 	s\n📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $0.53\n💰 Market ca
@@ -587,9 +587,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:IeuUcX4iX_BvzLOreyfyP
+UID:yNh1-Cdki0VXIeq_us23c
 SUMMARY:REGN Regeneron Pharmaceuticals (Pre-market) earnings
-DTSTAMP:20270101T130300Z
+DTSTAMP:20270101T222340Z
 DTSTART;VALUE=DATE:20270129
 DESCRIPTION:🏢 Regeneron Pharmaceuticals\n📊 Symbol: REGN\n🏭 Industr
 	y: Biotechnology\n📅 Fiscal quarter: Dec/2026\n💵 EPS forecast: $24.07
